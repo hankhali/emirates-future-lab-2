@@ -6,17 +6,23 @@
     <title>Emirates Future Lab | UAE Sustainability & AI</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-deep: #010818;
-            --green-primary: #00ffaa;
-            --green-gradient: linear-gradient(90deg, #00ffaa, #00ddff);
-            --blue-primary: #0066ff;
-            --blue-light: #44aaff;
-            --muted: rgba(255, 255, 255, 0.5);
-            --glass: rgba(255, 255, 255, 0.05);
-            --glass-border: rgba(255, 255, 255, 0.1);
+            --bg-deep: #0a1628;
+            --green-primary: #10b981;
+            --green-light: #d1fae5;
+            --green-gradient: linear-gradient(135deg, #10b981, #059669);
+            --blue-primary: #0366d6;
+            --blue-dark: #0550ae;
+            --blue-light: #54aeff;
+            --accent: #7c3aed;
+            --muted: rgba(255, 255, 255, 0.6);
+            --glass: rgba(255, 255, 255, 0.08);
+            --glass-border: rgba(255, 255, 255, 0.15);
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+            --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.25);
         }
 
         * {
@@ -36,7 +42,9 @@
             height: 100vh;
             overflow: hidden;
             color: white;
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
 
 
@@ -85,13 +93,13 @@
         }
 
         .hero-hitbox.sheikha {
-            border-color: rgba(135, 255, 158, 0.75);
-            box-shadow: 0 0 26px rgba(0, 255, 170, 0.25), inset 0 0 16px rgba(0, 255, 170, 0.12);
+            border-color: rgba(16, 185, 129, 0.6);
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.2), inset 0 0 12px rgba(16, 185, 129, 0.08);
         }
 
         .hero-hitbox.zayed {
-            border-color: rgba(130, 205, 255, 0.78);
-            box-shadow: 0 0 26px rgba(0, 150, 255, 0.25), inset 0 0 16px rgba(0, 150, 255, 0.12);
+            border-color: rgba(3, 102, 214, 0.6);
+            box-shadow: 0 0 20px rgba(3, 102, 214, 0.2), inset 0 0 12px rgba(3, 102, 214, 0.08);
         }
 
         .hero-hitbox.active {
@@ -116,12 +124,13 @@
             left: 50%;
             transform: translateX(-50%);
             background: rgba(0, 0, 0, 0.8);
-            border: 2px solid rgba(0, 255, 170, 0.5);
-            border-radius: 12px;
-            padding: 16px 32px;
+            border: 1.5px solid rgba(16, 185, 129, 0.4);
+            border-radius: 8px;
+            padding: 12px 24px;
             color: white;
-            font-family: 'Orbitron', sans-serif;
+            font-family: 'Inter', sans-serif;
             font-size: 14px;
+            font-weight: 500;
             z-index: 10000;
             animation: slideDown 0.5s ease, slideUp 0.5s ease 2.5s forwards;
         }
@@ -237,30 +246,35 @@
 
         .signup-badge {
             display: inline-block;
-            background: rgba(0, 255, 170, 0.1);
-            border: 1px solid rgba(0, 255, 170, 0.3);
-            color: #00ffaa;
-            font-family: 'Orbitron', sans-serif;
-            font-size: 11px;
-            letter-spacing: 2px;
-            border-radius: 50px;
-            padding: 5px 14px;
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            color: #10b981;
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border-radius: 6px;
+            padding: 6px 12px;
             text-transform: uppercase;
         }
 
         .signup-title {
-            font-family: 'Orbitron', sans-serif;
-            font-size: 26px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
             color: white;
             margin-top: 12px;
             margin-bottom: 8px;
+            letter-spacing: -0.5px;
         }
 
         .signup-subtitle {
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
             font-size: 14px;
-            color: rgba(255, 255, 255, 0.4);
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.5);
             margin-bottom: 28px;
+            line-height: 1.5;
         }
 
         .form-group {
@@ -270,26 +284,27 @@
 
         .form-group label {
             display: block;
-            font-size: 12px;
-            color: rgba(255, 255, 255, 0.5);
-            margin-bottom: 6px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
+            font-size: 13px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 8px;
+            text-transform: none;
+            letter-spacing: 0;
         }
 
         .form-group input,
         .form-group select {
             width: 100%;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 12px;
-            padding: 14px 18px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1.5px solid rgba(255, 255, 255, 0.12);
+            border-radius: 8px;
+            padding: 12px 14px;
             color: white;
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
             font-size: 14px;
             box-sizing: border-box;
             outline: none;
-            transition: all 0.3s ease;
+            transition: all 0.2s ease;
         }
 
         .form-group input::placeholder,
@@ -299,8 +314,8 @@
 
         .form-group input:focus,
         .form-group select:focus {
-            border-color: rgba(0, 255, 170, 0.5);
-            box-shadow: 0 0 20px rgba(0, 255, 170, 0.08);
+            border-color: rgba(16, 185, 129, 0.6);
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
         }
 
         .form-group.error input,
@@ -341,38 +356,39 @@
 
         .xp-line {
             font-size: 12px;
-            color: rgba(200, 255, 200, 0.5);
+            color: rgba(16, 185, 129, 0.6);
             text-align: center;
             margin: 10px 0 18px;
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
         }
 
         .submit-btn {
             width: 100%;
-            height: 52px;
-            border-radius: 14px;
+            height: 48px;
+            border-radius: 8px;
             border: none;
-            font-family: 'Orbitron', sans-serif;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 2px;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0;
             cursor: pointer;
-            transition: all 0.3s ease;
+            transition: all 0.2s ease;
             position: relative;
             overflow: hidden;
-            text-transform: uppercase;
+            text-transform: none;
         }
 
         .submit-btn.sheika-theme {
-            background: linear-gradient(135deg, #00c97a, #00ffaa);
-            color: #001a0e;
-            box-shadow: 0 0 30px rgba(0, 255, 170, 0.25);
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            box-shadow: var(--shadow-md);
         }
 
         .submit-btn.zayed-theme {
-            background: linear-gradient(135deg, #0055dd, #00ccff);
+            background: linear-gradient(135deg, #0366d6, #0550ae);
             color: white;
-            box-shadow: 0 0 30px rgba(0, 102, 255, 0.25);
+            box-shadow: var(--shadow-md);
         }
 
         .submit-btn:hover:not(:disabled) {
@@ -424,18 +440,19 @@
             text-align: center;
             font-size: 13px;
             color: rgba(255, 255, 255, 0.6);
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
         }
 
         .signin-link a {
-            color: #00ffaa;
+            color: #10b981;
             cursor: pointer;
             text-decoration: none;
-            transition: color 0.3s ease;
+            transition: color 0.2s ease;
+            font-weight: 600;
         }
 
         .signin-link a:hover {
-            color: #00ddff;
+            color: #059669;
         }
 
         /* Loading Screen */
@@ -473,8 +490,9 @@
         }
 
         .loading-text {
-            font-family: 'Orbitron', sans-serif;
+            font-family: 'Plus Jakarta Sans', sans-serif;
             font-size: 28px;
+            font-weight: 700;
             color: white;
             text-align: center;
             margin-bottom: 20px;
@@ -483,9 +501,10 @@
         }
 
         .loading-guide {
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
             font-size: 16px;
-            color: rgba(0, 255, 170, 0.8);
+            font-weight: 500;
+            color: rgba(16, 185, 129, 0.8);
             margin-bottom: 40px;
             position: relative;
             z-index: 1;
@@ -606,62 +625,68 @@
         .mission-preview {
             width: 100%;
             max-width: 600px;
-            background: rgba(5, 15, 35, 0.80);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 16px;
+            background: rgba(10, 22, 40, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
             padding: 30px;
             text-align: center;
             backdrop-filter: blur(20px);
+            box-shadow: var(--shadow-md);
         }
 
         .mission-title {
-            font-family: 'Orbitron', sans-serif;
+            font-family: 'Plus Jakarta Sans', sans-serif;
             font-size: 22px;
+            font-weight: 700;
             color: white;
             margin-bottom: 12px;
+            letter-spacing: -0.3px;
         }
 
         .mission-subtitle {
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
             font-size: 14px;
+            font-weight: 400;
             color: rgba(255, 255, 255, 0.6);
             margin-bottom: 20px;
+            line-height: 1.5;
         }
 
         .xp-reward {
             display: inline-block;
-            background: rgba(0, 255, 170, 0.1);
-            border: 1px solid rgba(0, 255, 170, 0.3);
-            color: #00ffaa;
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: #10b981;
             padding: 8px 16px;
-            border-radius: 50px;
+            border-radius: 6px;
             font-size: 13px;
-            font-family: 'Orbitron', sans-serif;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
             margin-bottom: 20px;
         }
 
         .continue-btn {
-            padding: 14px 40px;
-            background: linear-gradient(135deg, #00c97a, #00ffaa);
-            color: #001a0e;
+            padding: 12px 36px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
             border: none;
-            border-radius: 50px;
-            font-family: 'Orbitron', sans-serif;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
             font-size: 14px;
-            font-weight: 700;
-            letter-spacing: 1px;
+            font-weight: 600;
+            letter-spacing: 0;
             cursor: pointer;
-            transition: all 0.3s ease;
-            box-shadow: 0 0 30px rgba(0, 255, 170, 0.25);
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow-md);
         }
 
         .continue-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 0 50px rgba(0, 255, 170, 0.4);
+            box-shadow: var(--shadow-lg);
         }
 
         .continue-btn.zayed {
-            background: linear-gradient(135deg, #0055dd, #00ccff);
+            background: linear-gradient(135deg, #0366d6, #0550ae);
             color: white;
         }
 
@@ -724,28 +749,33 @@
         }
 
         .dashboard-header h1 {
-            font-family: 'Orbitron', sans-serif;
-            font-size: 36px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
             color: white;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
         }
 
         .dashboard-header p {
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
             font-size: 16px;
+            font-weight: 400;
             color: rgba(255, 255, 255, 0.6);
             margin-bottom: 20px;
+            line-height: 1.6;
         }
 
         .guide-welcome {
-            font-family: 'Orbitron', sans-serif;
+            font-family: 'Inter', sans-serif;
             font-size: 18px;
-            color: #00ffaa;
-            letter-spacing: 1px;
+            font-weight: 600;
+            color: #10b981;
+            letter-spacing: 0;
         }
 
         .guide-welcome.zayed {
-            color: #00ccff;
+            color: #0366d6;
         }
 
         .missions-grid {
@@ -758,21 +788,24 @@
             margin-bottom: 40px !important;
             padding: 0 20px !important;
             box-sizing: border-box !important;
+            align-items: stretch !important;
         }
 
         .mission-card {
-            background: rgba(5, 20, 40, 0.85) !important;
-            border: 1px solid rgba(255, 255, 255, 0.1) !important;
-            border-radius: 16px !important;
+            background: rgba(10, 22, 40, 0.9) !important;
+            border: 1px solid rgba(255, 255, 255, 0.08) !important;
+            border-radius: 12px !important;
             overflow: hidden !important;
             cursor: pointer !important;
-            transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+            transition: all 0.25s ease !important;
             position: relative !important;
             opacity: 1 !important;
             display: flex !important;
             flex-direction: column !important;
             width: 100% !important;
-            height: fit-content !important;
+            height: 100% !important;
+            min-height: 390px !important;
+            box-shadow: var(--shadow-sm) !important;
         }
 
         @keyframes slideInCard {
@@ -793,17 +826,29 @@
         .mission-card:nth-child(5) { animation-delay: 0.5s; }
 
         .mission-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 0 30px rgba(0, 255, 170, 0.2);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(255, 255, 255, 0.15) !important;
         }
 
         .mission-card.start-here {
-            border: 2px solid #00ffaa;
-            box-shadow: 0 0 30px rgba(0, 255, 170, 0.25);
+            border: 1.5px solid #10b981 !important;
+            box-shadow: 0 0 24px rgba(16, 185, 129, 0.15), var(--shadow-md) !important;
         }
 
         .mission-card.start-here:hover {
-            box-shadow: 0 0 60px rgba(0, 255, 170, 0.3);
+            box-shadow: 0 0 32px rgba(16, 185, 129, 0.25), var(--shadow-lg) !important;
+        }
+
+        .mission-card.locked {
+            opacity: 0.78 !important;
+            border-color: rgba(255, 255, 255, 0.2) !important;
+            cursor: not-allowed !important;
+        }
+
+        .mission-card.locked:hover {
+            transform: none !important;
+            box-shadow: none !important;
         }
 
         .mission-image {
@@ -832,22 +877,29 @@
 
         .mission-badge {
             position: absolute;
-            top: 10px;
-            right: 10px;
-            background: rgba(0, 255, 170, 0.2);
-            border: 1px solid rgba(0, 255, 170, 0.5);
-            color: #00ffaa;
-            padding: 4px 12px;
-            border-radius: 50px;
+            top: 12px;
+            right: 12px;
+            background: rgba(16, 185, 129, 0.2);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            color: #10b981;
+            padding: 5px 10px;
+            border-radius: 6px;
             font-size: 11px;
-            font-weight: 700;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 0.4px;
         }
 
         .mission-badge.start {
-            background: rgba(0, 255, 170, 0.3);
+            background: rgba(16, 185, 129, 0.25);
             animation: pulse 2s infinite;
+        }
+
+        .mission-badge.locked {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.7);
         }
 
         .milestone-content {
@@ -863,25 +915,36 @@
             display: flex !important;
             flex-direction: column !important;
             gap: 0 !important;
-            flex-grow: 0 !important;
-            min-height: auto !important;
+            flex-grow: 1 !important;
+            min-height: 170px !important;
             max-width: 100% !important;
             margin: 0 !important;
         }
 
         .mission-title {
-            font-family: 'Orbitron', sans-serif;
-            font-size: 14px;
-            color: white;
-            margin-bottom: 4px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 18px;
             font-weight: 700;
+            color: white;
+            margin-bottom: 6px;
+            letter-spacing: -0.3px;
+            line-height: 1.3;
         }
 
         .mission-topic {
-            font-size: 10px;
-            color: rgba(255, 255, 255, 0.5);
-            text-transform: uppercase;
-            letter-spacing: 2px;
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.6);
+            text-transform: none;
+            letter-spacing: 0;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .mission-duration {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
             margin-bottom: 10px;
         }
 
@@ -894,13 +957,14 @@
         }
 
         .mission-xp {
-            background: rgba(0, 255, 170, 0.1);
-            border: 1px solid rgba(0, 255, 170, 0.3);
-            color: #00ffaa;
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: #10b981;
             padding: 4px 10px;
-            border-radius: 50px;
-            font-size: 10px;
-            font-weight: 700;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
             white-space: nowrap;
         }
 
@@ -912,35 +976,37 @@
 
         .mission-button {
             width: 100% !important;
-            height: 40px !important;
-            background: linear-gradient(135deg, #00c97a, #00ffaa) !important;
-            color: #001a0e !important;
+            height: 44px !important;
+            background: linear-gradient(135deg, #10b981, #059669) !important;
+            color: white !important;
             border: none !important;
             border-radius: 8px !important;
-            font-family: 'Orbitron', sans-serif !important;
-            font-size: 11px !important;
-            font-weight: 700 !important;
+            font-family: 'Inter', sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 600 !important;
             cursor: pointer !important;
-            transition: all 0.3s ease !important;
-            letter-spacing: 1px !important;
-            text-transform: uppercase !important;
-            margin-top: 12px !important;
+            transition: all 0.2s ease !important;
+            letter-spacing: 0 !important;
+            text-transform: none !important;
+            margin-top: auto !important;
+            box-shadow: var(--shadow-sm) !important;
         }
 
         .mission-button:hover {
-            box-shadow: 0 0 20px rgba(0, 255, 170, 0.3);
-            transform: scale(1.02);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
         }
 
         .mission-button.locked {
-            background: rgba(255, 255, 255, 0.1);
-            color: rgba(255, 255, 255, 0.4);
-            cursor: not-allowed;
+            background: rgba(255, 255, 255, 0.08) !important;
+            color: rgba(255, 255, 255, 0.5) !important;
+            cursor: not-allowed !important;
+            box-shadow: none !important;
         }
 
         .mission-button.locked:hover {
-            box-shadow: none;
-            transform: scale(1);
+            box-shadow: none !important;
+            transform: none !important;
         }
 
         .dashboard-footer {
@@ -990,42 +1056,44 @@
             justify-content: space-between;
             align-items: center;
             padding: 16px 24px;
-            background: rgba(5, 20, 40, 0.6);
+            background: rgba(10, 22, 40, 0.8);
             backdrop-filter: blur(16px);
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
             position: relative;
             z-index: 2;
-            font-family: 'Orbitron', sans-serif;
+            font-family: 'Inter', sans-serif;
         }
 
         .mission-back-btn {
-            font-size: 11px;
-            color: #00ffaa;
+            font-size: 13px;
+            font-weight: 600;
+            color: #10b981;
             cursor: pointer;
             display: flex;
             align-items: center;
             gap: 6px;
-            letter-spacing: 1px;
-            transition: opacity 0.3s ease;
+            letter-spacing: 0;
+            transition: opacity 0.2s ease;
         }
 
         .mission-back-btn:hover {
-            opacity: 0.7;
+            opacity: 0.8;
         }
 
         .mission-top-title {
-            font-size: 16px;
+            font-size: 15px;
+            font-weight: 600;
             white-space: nowrap;
             flex: 1;
             text-align: center;
             color: white;
-            font-weight: 700;
         }
 
         .mission-xp-counter {
-            font-size: 12px;
-            color: #00ffaa;
-            letter-spacing: 1px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #10b981;
+            letter-spacing: 0;
         }
 
         .mission-progress-bar {
@@ -1037,37 +1105,45 @@
 
         .mission-progress-fill {
             height: 100%;
-            background: linear-gradient(90deg, #00ffaa, #00ddff);
+            background: linear-gradient(90deg, #10b981, #0366d6);
             width: 0%;
             transition: width 0.4s ease;
         }
 
         .mission-tabs {
             display: flex;
-            gap: 24px;
-            padding: 20px 24px;
-            background: rgba(5, 20, 40, 0.5);
+            gap: 32px;
+            padding: 24px 32px;
+            background: rgba(10, 22, 40, 0.6);
             backdrop-filter: blur(16px);
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
             position: relative;
             z-index: 2;
-            font-family: 'Orbitron', sans-serif;
-            font-size: 13px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 600;
             overflow-x: auto;
+            justify-content: center;
         }
 
         .mission-tab {
             background: transparent;
             border: none;
-            color: rgba(255, 255, 255, 0.4);
+            color: rgba(255, 255, 255, 0.5);
             cursor: pointer;
-            padding: 8px 0;
+            padding: 12px 16px;
             border-bottom: 2px solid transparent;
             transition: all 0.3s ease;
-            font-family: 'Orbitron', sans-serif;
-            font-size: 13px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 600;
             white-space: nowrap;
-            letter-spacing: 1px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .mission-tab:hover {
+            color: rgba(255, 255, 255, 0.8);
         }
 
         .mission-tab.active {
@@ -1075,8 +1151,58 @@
             border-bottom-color: #00ffaa;
         }
 
+        .mission-tab[data-tab="learn"].completed {
+            color: #00ffaa;
+        }
+
+        .mission-tab .tab-check {
+            margin-left: 6px;
+            font-size: 12px;
+        }
+
+        .mission-tab[data-tab="quiz"]:not(.unlocked),
+        .mission-tab[data-tab="challenge"]:not(.unlocked),
+        .mission-tab[data-tab="bonus"]:not(.unlocked) {
+            color: rgba(255, 255, 255, 0.3);
+            position: relative;
+        }
+
+        .mission-tab[data-tab="quiz"]:not(.unlocked)::after,
+        .mission-tab[data-tab="challenge"]:not(.unlocked)::after,
+        .mission-tab[data-tab="bonus"]:not(.unlocked)::after {
+            content: '🔒 3 questions';
+            display: block;
+            font-size: 10px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.2);
+            margin-top: 2px;
+        }
+
+        .mission-tab[data-tab="challenge"]:not(.unlocked)::after {
+            content: '🔒 1 challenge';
+        }
+
+        .mission-tab[data-tab="bonus"]:not(.unlocked)::after {
+            content: '🔒 Finish challenge';
+        }
+
+        .mission-tab.unlocked {
+            color: rgba(255, 255, 255, 0.7);
+            animation: tabGlow 0.8s ease;
+        }
+
+        .mission-tab.unlocked:hover {
+            color: #00ffaa;
+        }
+
+        @keyframes tabGlow {
+            0% { box-shadow: 0 0 0 rgba(0, 255, 170, 0); }
+            50% { box-shadow: 0 0 30px rgba(0, 255, 170, 0.5), inset 0 0 20px rgba(0, 255, 170, 0.1); }
+            100% { box-shadow: 0 0 0 rgba(0, 255, 170, 0); }
+        }
+
         .mission-tab:hover {
-            color: rgba(255, 255, 255, 0.6);
+            color: rgba(255, 255, 255, 0.8);
         }
 
         .mission-content {
@@ -1102,292 +1228,680 @@
             max-height: 100%;
         }
 
-        /* LEARN TAB */
-        .learn-carousel {
-            position: relative;
-            margin: 80px auto;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 40px;
-            max-width: 1000px;
-            width: 100%;
-            padding: 0 20px;
-            box-sizing: border-box;
+        /* LEARN TAB - Kid-Friendly Vertical Stack Design */
+        .learn-container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 0 20px 40px;
+        }
+
+        .learn-header {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.4);
+            letter-spacing: 2px;
+            text-align: center;
+            margin-bottom: 24px;
+            text-transform: uppercase;
         }
 
         .learn-cards {
-            flex: 1;
-            max-width: 650px;
             display: flex;
-            justify-content: center;
-            align-items: center;
-            position: relative;
-            height: 800px;
+            flex-direction: column;
+            gap: 24px;
         }
 
         .learn-card {
-            background: rgba(5, 20, 40, 0.85);
+            background: rgba(5, 20, 40, 0.9);
             border: 2px solid rgba(0, 255, 170, 0.2);
-            border-radius: 24px;
+            border-radius: 16px;
             backdrop-filter: blur(20px);
-            padding: 32px 36px;
-            position: absolute;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
             width: 100%;
-            max-width: 600px;
-            opacity: 0;
-            transition: all 0.5s ease;
-            cursor: pointer;
-            overflow: visible;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
+            max-width: 700px;
+            margin: 0 auto;
         }
 
-        .learn-card.active {
-            opacity: 1;
-            z-index: 10;
-            animation: slideUpIn 0.6s ease forwards;
-            transform: translate(-50%, -50%);
+        .learn-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 255, 170, 0.1);
         }
 
-        .learn-card.hidden {
-            opacity: 0;
-            z-index: 0;
-            visibility: hidden;
-            transform: translate(-50%, -50%);
-        }
-
-        @keyframes slideUpIn {
-            from { opacity: 0; transform: translate(-50%, -40%); }
-            to { opacity: 1; transform: translate(-50%, -50%); }
-        }
-
-        .learn-carousel-button {
-            background: rgba(0, 255, 170, 0.2);
-            border: 2px solid rgba(0, 255, 170, 0.4);
-            color: #00ffaa;
-            width: 70px;
-            height: 70px;
-            border-radius: 50%;
-            cursor: pointer;
-            font-size: 32px;
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: bold;
-            flex-shrink: 0;
-        }
-
-        .learn-carousel-button:hover:not(:disabled) {
-            background: rgba(0, 255, 170, 0.35);
-            box-shadow: 0 0 30px rgba(0, 255, 170, 0.5);
-            transform: scale(1.1);
-        }
-
-        .learn-carousel-button:disabled {
-            opacity: 0.2;
-            cursor: not-allowed;
-        }
-
-        .learn-carousel-counter {
-            position: absolute;
-            bottom: -60px;
-            left: 50%;
-            transform: translateX(-50%);
-            font-size: 14px;
-            color: rgba(0, 255, 170, 0.6);
-            text-align: center;
+        .learn-card-image-wrapper {
+            position: relative;
             width: 100%;
-            font-weight: 600;
+            height: 280px;
+            overflow: hidden;
         }
 
         .learn-card-image {
-            width: calc(100% + 72px);
-            height: 280px;
-            margin: -32px -36px 24px -36px;
-            object-fit: cover;
-            border-radius: 22px 22px 0 0;
-            display: block;
-        }
-
-        .learn-card-reveal {
-            display: inline-block;
-            background: rgba(0, 255, 170, 0.15);
-            border: 1px solid rgba(0, 255, 170, 0.3);
-            border-radius: 50px;
-            padding: 6px 14px;
-            font-size: 11px;
-            color: #00ffaa;
-            cursor: pointer;
-            margin-top: 8px;
-            transition: all 0.3s ease;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-weight: 700;
-        }
-
-        .learn-card-reveal:hover {
-            background: rgba(0, 255, 170, 0.25);
-            box-shadow: 0 0 10px rgba(0, 255, 170, 0.3);
-        }
-
-        .learn-card-fact {
-            display: none;
-            background: rgba(0, 255, 170, 0.08);
-            border-left: 3px solid #00ffaa;
-            padding: 12px 14px;
-            border-radius: 8px;
-            margin-top: 12px;
-            font-size: 13px;
-            color: rgba(255, 255, 255, 0.8);
-            animation: slideDown 0.3s ease;
-        }
-
-        .learn-card-fact.revealed {
-            display: block;
-        }
-
-        @keyframes slideDown {
-            from { opacity: 0; transform: translateY(-10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .learn-card::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            width: 4px;
+            width: 100%;
             height: 100%;
-            background: linear-gradient(#00ffaa, #00ddff);
-            border-radius: 20px 0 0 20px;
+            object-fit: cover;
+            border-radius: 16px 16px 0 0;
+            display: block;
         }
 
-        .learn-card:nth-child(1) { animation-delay: 0ms; }
-        .learn-card:nth-child(2) { animation-delay: 150ms; }
-        .learn-card:nth-child(3) { animation-delay: 300ms; }
-
-        .learn-card-number {
+        .learn-card-badge {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: rgba(0, 255, 170, 0.9);
+            color: #051428;
             font-family: 'Orbitron', sans-serif;
-            font-size: 11px;
-            color: rgba(0, 255, 170, 0.5);
-            letter-spacing: 2px;
-            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 8px 14px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 255, 170, 0.6), 0 4px 15px rgba(0, 0, 0, 0.3);
+            animation: badgeGlow 2s ease-in-out infinite;
+            z-index: 10;
+        }
+
+        @keyframes badgeGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(0, 255, 170, 0.6), 0 4px 15px rgba(0, 0, 0, 0.3); }
+            50% { box-shadow: 0 0 30px rgba(0, 255, 170, 0.9), 0 4px 15px rgba(0, 0, 0, 0.3); }
+        }
+
+        .learn-card-content {
+            padding: 24px 28px;
+            position: relative;
+            border-left: 4px solid #00ffaa;
         }
 
         .learn-card-title {
-            font-family: 'Orbitron', sans-serif;
-            font-size: 16px;
-            color: white;
-            margin-bottom: 8px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 18px;
             font-weight: 700;
+            color: white;
+            margin-bottom: 12px;
+            letter-spacing: -0.3px;
         }
 
         .learn-card-body {
-            font-size: 14px;
-            color: rgba(255, 255, 255, 0.7);
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.75);
             line-height: 1.7;
-            margin-bottom: 14px;
+            margin-bottom: 16px;
+        }
+
+        /* Fun Fact Card - Interactive */
+        .fun-fact-card {
+            background: rgba(255, 200, 0, 0.15);
+            border: 1px solid rgba(255, 200, 0, 0.4);
+            border-radius: 12px;
+            padding: 12px 16px;
+            margin: 16px 0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .fun-fact-card:hover {
+            background: rgba(255, 200, 0, 0.25);
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba(255, 200, 0, 0.2);
+        }
+
+        .fun-fact-icon {
+            font-size: 24px;
+            line-height: 1;
+            animation: pulseBulb 1.5s ease-in-out infinite;
+            flex-shrink: 0;
+        }
+
+        @keyframes pulseBulb {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .fun-fact-header {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            color: #ffc800;
+            margin-bottom: 2px;
+        }
+
+        .fun-fact-text {
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.5;
+        }
+
+        .fun-fact-expanded {
+            display: none;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(255, 200, 0, 0.3);
+        }
+
+        .fun-fact-expanded.show {
+            display: block;
+            animation: expandFact 0.3s ease;
+        }
+
+        @keyframes expandFact {
+            from { opacity: 0; transform: translateY(-5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fun-fact-did-you-know {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            color: #ffc800;
+            margin-bottom: 6px;
+        }
+
+        .fun-fact-detail {
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.6;
         }
 
         .learn-card-stat {
             display: inline-block;
-            background: rgba(0, 255, 170, 0.08);
-            border: 1px solid rgba(0, 255, 170, 0.2);
-            border-radius: 50px;
-            padding: 4px 14px;
-            font-size: 12px;
+            background: rgba(0, 255, 170, 0.15);
+            border: 1px solid rgba(0, 255, 170, 0.3);
+            border-radius: 8px;
+            padding: 8px 14px;
+            font-size: 13px;
+            font-weight: 600;
             color: #00ffaa;
-            font-family: 'Exo 2', sans-serif;
+            font-family: 'Inter', sans-serif;
         }
 
-        .mission-next-btn {
-            background: linear-gradient(135deg, #00c97a, #00ffaa);
-            color: #001a0e;
+        /* Progress Dots */
+        .learn-progress-dots {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin: 32px 0;
+        }
+
+        .progress-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .progress-dot.active {
+            width: 10px;
+            height: 10px;
+            background: #00ffaa;
+            box-shadow: 0 0 10px rgba(0, 255, 170, 0.5);
+        }
+
+        /* CTA Button */
+        .learn-cta-button {
+            display: block;
+            width: 100%;
+            max-width: 400px;
+            margin: 32px auto 0;
+            background: linear-gradient(135deg, #00ffaa, #00cc88);
+            color: #051428;
             border: none;
-            border-radius: 50px;
-            padding: 14px 32px;
+            border-radius: 12px;
+            padding: 0;
+            height: 56px;
             font-family: 'Orbitron', sans-serif;
-            font-size: 13px;
+            font-size: 16px;
             font-weight: 700;
             letter-spacing: 1px;
             cursor: pointer;
             transition: all 0.3s ease;
-            box-shadow: 0 0 30px rgba(0, 255, 170, 0.25);
+            box-shadow: 0 0 30px rgba(0, 255, 170, 0.4);
             position: relative;
             overflow: hidden;
-            text-transform: uppercase;
         }
 
-        .mission-next-btn::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
+        .learn-cta-button:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 0 40px rgba(0, 255, 170, 0.6);
+        }
+
+        /* Mission Next Button (Quiz -> Challenge) */
+        .mission-next-btn {
+            display: block;
             width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-            animation: shimmer 2s infinite;
+            max-width: 400px;
+            margin: 24px auto 0;
+            background: linear-gradient(135deg, #00ffaa, #00cc88);
+            color: #051428;
+            border: none;
+            border-radius: 12px;
+            padding: 16px 28px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 30px rgba(0, 255, 170, 0.4);
         }
 
         .mission-next-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 0 50px rgba(0, 255, 170, 0.4);
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 0 40px rgba(0, 255, 170, 0.6);
         }
 
-        /* QUIZ TAB */
+        .learn-cta-button-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            height: 100%;
+        }
+
+        .learn-cta-arrow {
+            animation: bounceArrow 1s ease-in-out infinite;
+        }
+
+        @keyframes bounceArrow {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(4px); }
+        }
+
+        /* PREMIUM INTERACTIVE EFFECTS */
+
+        /* Effect 1: 3D Card Tilt */
+        .learn-card {
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+
+        .learn-card.tilting {
+            transition: transform 0.1s ease;
+        }
+
+        .learn-card.resetting {
+            transition: transform 0.5s ease;
+        }
+
+        .card-glare {
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            pointer-events: none;
+            z-index: 20;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .learn-card:hover .card-glare {
+            opacity: 1;
+        }
+
+        /* Effect 2: Image Parallax Window */
+        .learn-card-image-wrapper {
+            overflow: hidden;
+        }
+
+        .learn-card-image {
+            transform: scale(1.12);
+            will-change: transform;
+        }
+
+        .learn-card-image.parallaxing {
+            transition: transform 0.15s ease;
+        }
+
+        .learn-card-image.resetting {
+            transition: transform 0.6s ease;
+        }
+
+        /* Effect 3: Glowing Hotspots */
+        .image-hotspot {
+            position: absolute;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(0, 255, 170, 0.3);
+            border: 2px solid #00ffaa;
+            cursor: pointer;
+            z-index: 5;
+            transform: translate(-50%, -50%);
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .image-hotspot::before {
+            content: '';
+            position: absolute;
+            inset: -6px;
+            border-radius: 50%;
+            border: 2px solid rgba(0, 255, 170, 0.5);
+            animation: hotspot-pulse 2s ease-out infinite;
+        }
+
+        @keyframes hotspot-pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            100% { transform: scale(2.5); opacity: 0; }
+        }
+
+        .image-hotspot:hover {
+            transform: translate(-50%, -50%) scale(1.15);
+            background: rgba(0, 255, 170, 0.5);
+        }
+
+        .hotspot-tooltip {
+            position: absolute;
+            bottom: calc(100% + 12px);
+            left: 50%;
+            transform: translateX(-50%) translateY(8px);
+            background: rgba(5, 20, 40, 0.95);
+            border: 1px solid rgba(0, 255, 170, 0.3);
+            border-radius: 12px;
+            padding: 10px 14px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 180px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            opacity: 0;
+            pointer-events: none;
+            z-index: 100;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+
+        .hotspot-tooltip::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            border: 6px solid transparent;
+            border-top-color: rgba(0, 255, 170, 0.3);
+        }
+
+        .image-hotspot:hover .hotspot-tooltip {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Effect 4: Magnetic Fun Fact Reveal */
+        .fun-fact-zone {
+            position: relative;
+            margin: 16px 0;
+        }
+
+        .fun-fact-content {
+            background: rgba(255, 200, 0, 0.15);
+            border: 1px solid rgba(255, 200, 0, 0.4);
+            border-radius: 12px;
+            padding: 12px 16px;
+        }
+
+        .fun-fact-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(5, 20, 40, 0.85);
+            backdrop-filter: blur(8px);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            z-index: 10;
+            transition: opacity 0.3s ease, backdrop-filter 0.3s ease;
+            cursor: pointer;
+        }
+
+        .fun-fact-overlay-text {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: rgba(255, 255, 255, 0.3);
+            text-transform: uppercase;
+        }
+
+        .fun-fact-cursor {
+            font-size: 16px;
+            animation: cursor-pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes cursor-pulse {
+            0%, 100% { opacity: 0.4; transform: translate(0, 0); }
+            50% { opacity: 1; transform: translate(2px, -2px); }
+        }
+
+        .fun-fact-zone.revealed .fun-fact-overlay {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .fun-fact-zone.revealed {
+            box-shadow: 0 0 20px rgba(0, 255, 170, 0.2);
+        }
+
+        /* Effect 5: Animated Stat Counter */
+        .stat-number.animating {
+            color: #00ffaa;
+            text-shadow: 0 0 10px rgba(0, 255, 170, 0.5);
+        }
+
+        /* Effect 6: Card Entrance Animation */
+        @keyframes card-enter {
+            from {
+                opacity: 0;
+                transform: translateY(40px) scale(0.96);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .learn-card.entering {
+            animation: card-enter 0.6s cubic-bezier(0.34, 1.2, 0.64, 1) both forwards;
+        }
+
+        .learn-card:nth-child(1).entering { animation-delay: 0ms; }
+        .learn-card:nth-child(2).entering { animation-delay: 150ms; }
+        .learn-card:nth-child(3).entering { animation-delay: 300ms; }
+
+        /* QUIZ TAB - Game Show Design */
         .quiz-container {
-            max-width: 600px;
+            max-width: 640px;
             margin: 0 auto;
         }
 
+        @keyframes question-enter {
+            from { opacity: 0; transform: translateX(60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
         .quiz-question {
-            background: rgba(5, 20, 40, 0.75);
+            background: rgba(10, 22, 40, 0.9);
             border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 20px;
             backdrop-filter: blur(16px);
-            padding: 32px;
-            animation: fadeUp 0.6s ease;
+            padding: 36px 40px;
+            animation: question-enter 0.4s cubic-bezier(0.34, 1.2, 0.64, 1) both;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 255, 170, 0.05);
+        }
+
+        .quiz-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
         }
 
         .quiz-question-number {
-            font-size: 12px;
-            color: rgba(255, 255, 255, 0.4);
-            margin-bottom: 16px;
-        }
-
-        .quiz-question-text {
             font-family: 'Orbitron', sans-serif;
-            font-size: 18px;
-            color: white;
-            margin-bottom: 24px;
-            line-height: 1.5;
+            font-size: 11px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.3);
+            letter-spacing: 3px;
+            text-transform: uppercase;
         }
 
-        .quiz-options {
+        .quiz-score-dots {
             display: flex;
-            flex-direction: column;
-            gap: 12px;
+            gap: 8px;
         }
 
-        .quiz-option {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 12px;
-            padding: 14px 18px;
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            cursor: pointer;
+        .quiz-score-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.15);
             transition: all 0.3s ease;
         }
 
-        .quiz-option:hover {
-            border-color: rgba(0, 255, 170, 0.3);
-            background: rgba(0, 255, 170, 0.05);
+        .quiz-score-dot.correct {
+            background: #00ffaa;
+            box-shadow: 0 0 10px rgba(0, 255, 170, 0.5);
+            animation: dot-pop 0.4s cubic-bezier(0.34, 1.4, 0.64, 1);
+        }
+
+        .quiz-score-dot.wrong {
+            background: rgba(255, 100, 100, 0.8);
+            animation: dot-pop 0.4s cubic-bezier(0.34, 1.4, 0.64, 1);
+        }
+
+        @keyframes dot-pop {
+            0% { transform: scale(0); }
+            60% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+
+        .quiz-question-text-wrapper {
+            display: flex;
+            align-items: stretch;
+            margin-bottom: 28px;
+            gap: 16px;
+        }
+
+        .quiz-question-line {
+            width: 4px;
+            min-height: 100%;
+            background: linear-gradient(to bottom, #00ffaa, transparent);
+            border-radius: 4px;
+            flex-shrink: 0;
+        }
+
+        .quiz-question-text {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 22px;
+            font-weight: 600;
+            color: white;
+            line-height: 1.5;
+            max-width: 580px;
+            letter-spacing: -0.2px;
+        }
+
+        /* Timer Bar */
+        .quiz-timer-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .quiz-timer-bar {
+            flex: 1;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 4px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .quiz-timer-fill {
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(90deg, #00ffaa, #00ddff);
+            border-radius: 4px;
+            animation: timer-shrink 30s linear forwards;
+        }
+
+        .quiz-timer-fill.warning {
+            background: rgba(255, 100, 100, 0.8);
+            animation: timer-shrink 10s linear forwards, timer-pulse 1s ease-in-out infinite;
+        }
+
+        @keyframes timer-shrink {
+            from { width: 100%; }
+            to { width: 0%; }
+        }
+
+        @keyframes timer-pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+
+        .quiz-timer-text {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 11px;
+            color: #00ffaa;
+            font-weight: 600;
+            min-width: 36px;
+            text-align: right;
+        }
+
+        .quiz-timer-text.warning {
+            color: rgba(255, 100, 100, 0.8);
+        }
+
+        .quiz-xp-pill {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            background: rgba(255, 200, 0, 0.1);
+            border: 1px solid rgba(255, 200, 0, 0.3);
+            border-radius: 20px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 10px;
+            font-weight: 600;
+            color: rgba(255, 200, 0, 0.9);
+            white-space: nowrap;
+            transition: all 0.3s ease;
+        }
+
+        .quiz-xp-pill.bonus {
+            background: rgba(0, 255, 170, 0.15);
+            border-color: rgba(0, 255, 170, 0.5);
+            color: #00ffaa;
+            animation: xp-pulse 1s ease-in-out infinite;
+        }
+
+        @keyframes xp-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        /* Answer Buttons */
+        .quiz-options {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .quiz-option {
+            height: 64px;
+            border-radius: 14px;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: 1px solid;
         }
 
         .quiz-option.disabled {
@@ -1395,69 +1909,276 @@
         }
 
         .quiz-option-letter {
-            width: 32px;
-            height: 32px;
+            width: 36px;
+            height: 36px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.08);
             display: flex;
             align-items: center;
             justify-content: center;
             font-family: 'Orbitron', sans-serif;
-            font-size: 12px;
+            font-size: 14px;
             font-weight: 700;
             flex-shrink: 0;
-            transition: all 0.3s ease;
+            transition: all 0.2s ease;
         }
 
         .quiz-option-text {
-            font-size: 14px;
-            color: rgba(255, 255, 255, 0.8);
+            font-size: 15px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.9);
         }
 
-        .quiz-option.correct {
-            border-color: rgba(0, 255, 170, 0.8);
+        /* Button A - Blue */
+        .quiz-option[data-option="0"] {
+            background: rgba(59, 130, 246, 0.08);
+            border-color: rgba(59, 130, 246, 0.3);
+        }
+
+        .quiz-option[data-option="0"] .quiz-option-letter {
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+        }
+
+        .quiz-option[data-option="0"]:hover:not(.disabled):not(.correct):not(.wrong) {
+            background: rgba(59, 130, 246, 0.15);
+            border-color: rgba(59, 130, 246, 0.6);
+            transform: translateX(6px);
+            box-shadow: -4px 0 20px rgba(59, 130, 246, 0.2);
+        }
+
+        /* Button B - Purple */
+        .quiz-option[data-option="1"] {
+            background: rgba(139, 92, 246, 0.08);
+            border-color: rgba(139, 92, 246, 0.3);
+        }
+
+        .quiz-option[data-option="1"] .quiz-option-letter {
+            background: rgba(139, 92, 246, 0.2);
+            color: #a78bfa;
+        }
+
+        .quiz-option[data-option="1"]:hover:not(.disabled):not(.correct):not(.wrong) {
+            background: rgba(139, 92, 246, 0.15);
+            border-color: rgba(139, 92, 246, 0.6);
+            transform: translateX(6px);
+            box-shadow: -4px 0 20px rgba(139, 92, 246, 0.2);
+        }
+
+        /* Button C - Orange */
+        .quiz-option[data-option="2"] {
+            background: rgba(249, 115, 22, 0.08);
+            border-color: rgba(249, 115, 22, 0.3);
+        }
+
+        .quiz-option[data-option="2"] .quiz-option-letter {
+            background: rgba(249, 115, 22, 0.2);
+            color: #fb923c;
+        }
+
+        .quiz-option[data-option="2"]:hover:not(.disabled):not(.correct):not(.wrong) {
+            background: rgba(249, 115, 22, 0.15);
+            border-color: rgba(249, 115, 22, 0.6);
+            transform: translateX(6px);
+            box-shadow: -4px 0 20px rgba(249, 115, 22, 0.2);
+        }
+
+        /* Button D - Green */
+        .quiz-option[data-option="3"] {
+            background: rgba(0, 255, 170, 0.06);
+            border-color: rgba(0, 255, 170, 0.2);
+        }
+
+        .quiz-option[data-option="3"] .quiz-option-letter {
             background: rgba(0, 255, 170, 0.1);
+            color: #00ffaa;
+        }
+
+        .quiz-option[data-option="3"]:hover:not(.disabled):not(.correct):not(.wrong) {
+            background: rgba(0, 255, 170, 0.12);
+            border-color: rgba(0, 255, 170, 0.5);
+            transform: translateX(6px);
+            box-shadow: -4px 0 20px rgba(0, 255, 170, 0.2);
+        }
+
+        /* Correct Answer State */
+        .quiz-option.correct {
+            background: rgba(0, 255, 170, 0.2) !important;
+            border: 2px solid #00ffaa !important;
+            box-shadow: 0 0 30px rgba(0, 255, 170, 0.4);
+            transform: scale(1.02);
         }
 
         .quiz-option.correct .quiz-option-letter {
-            background: #00ffaa;
-            color: #001a0e;
+            background: #00ffaa !important;
+            color: #001a0e !important;
         }
 
+        .quiz-option.correct .quiz-option-text {
+            color: white;
+        }
+
+        /* Wrong Answer State */
         .quiz-option.wrong {
-            border-color: rgba(255, 80, 80, 0.6);
-            background: rgba(255, 80, 80, 0.05);
-            animation: shake 0.5s;
+            background: rgba(255, 80, 80, 0.15) !important;
+            border: 2px solid rgba(255, 80, 80, 0.6) !important;
+            animation: shake 0.5s ease;
         }
 
-        .quiz-feedback {
-            margin-top: 16px;
-            font-size: 14px;
-            padding: 12px 16px;
-            border-radius: 8px;
-            text-align: center;
+        .quiz-option.wrong .quiz-option-letter {
+            background: rgba(255, 80, 80, 0.3) !important;
+            color: rgba(255, 100, 100, 0.9) !important;
         }
 
-        .quiz-feedback.correct {
-            background: rgba(0, 255, 170, 0.15);
-            color: #00ffaa;
-            border: 1px solid rgba(0, 255, 170, 0.3);
+        .quiz-option.faded {
+            opacity: 0.3;
+            pointer-events: none;
         }
 
-        .quiz-feedback.wrong {
-            background: rgba(255, 80, 80, 0.15);
-            color: #ff5050;
-            border: 1px solid rgba(255, 80, 80, 0.3);
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-8px); }
+            40% { transform: translateX(8px); }
+            60% { transform: translateX(-5px); }
+            80% { transform: translateX(5px); }
         }
 
-        .xp-earned {
+        /* XP Float Animation */
+        @keyframes xp-float {
+            from { opacity: 1; transform: translateY(0); }
+            to { opacity: 0; transform: translateY(-60px); }
+        }
+
+        .xp-float {
             position: absolute;
             font-family: 'Orbitron', sans-serif;
-            font-size: 18px;
+            font-size: 20px;
             font-weight: 700;
             color: #00ffaa;
             pointer-events: none;
-            animation: floatUp 1.5s ease-out forwards;
+            animation: xp-float 1s ease forwards;
+            z-index: 100;
+        }
+
+        /* Explanation Card */
+        @keyframes slide-up {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .quiz-explanation {
+            margin-top: 20px;
+            padding: 14px 18px;
+            background: rgba(0, 255, 170, 0.05);
+            border-left: 3px solid #00ffaa;
+            border-radius: 0 12px 12px 0;
+            animation: slide-up 0.4s ease both;
+            animation-delay: 0.4s;
+        }
+
+        .quiz-explanation.wrong {
+            background: rgba(255, 80, 80, 0.05);
+            border-left-color: rgba(255, 80, 80, 0.6);
+        }
+
+        .quiz-explanation-label {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .quiz-explanation-label.correct {
+            color: #00ffaa;
+        }
+
+        .quiz-explanation-label.wrong {
+            color: rgba(255, 100, 100, 0.8);
+        }
+
+        .quiz-explanation-text {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.5;
+        }
+
+        .correct-answer-label {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 4px;
+            font-style: italic;
+        }
+
+        /* Motivational Line */
+        .quiz-motivation {
+            font-family: 'Exo 2', sans-serif;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.25);
+            text-align: center;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        /* Quiz Summary */
+        .quiz-summary {
+            background: rgba(10, 22, 40, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            backdrop-filter: blur(16px);
+            padding: 48px 40px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 255, 170, 0.05);
+        }
+
+        .quiz-summary-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 24px;
+        }
+
+        .quiz-stars {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .quiz-star {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #00ffaa, #00ddff);
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            animation: star-pop 0.5s cubic-bezier(0.34, 1.4, 0.64, 1) both;
+        }
+
+        .quiz-star.empty {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .quiz-star:nth-child(1) { animation-delay: 0ms; }
+        .quiz-star:nth-child(2) { animation-delay: 150ms; }
+        .quiz-star:nth-child(3) { animation-delay: 300ms; }
+
+        @keyframes star-pop {
+            0% { transform: scale(0) rotate(-180deg); opacity: 0; }
+            60% { transform: scale(1.2) rotate(10deg); }
+            100% { transform: scale(1) rotate(0); opacity: 1; }
+        }
+
+        .quiz-score-text {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 28px;
+        }
+
+        .quiz-score-xp {
+            color: #00ffaa;
+            font-weight: 700;
         }
 
         /* CHALLENGE TAB */
@@ -1470,6 +2191,239 @@
             backdrop-filter: blur(16px);
             padding: 32px;
             animation: fadeUp 0.6s ease;
+        }
+
+        /* BONUS TAB - UAE Emirates Drag & Drop */
+        .bonus-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px 40px;
+        }
+
+        .bonus-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .bonus-header h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 24px;
+            color: #00ffaa;
+            margin-bottom: 8px;
+            text-shadow: 0 0 20px rgba(0, 255, 170, 0.3);
+        }
+
+        .bonus-header p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .bonus-game-area {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .uae-map-container {
+            width: 100%;
+            max-width: 700px;
+            position: relative;
+            background: rgba(5, 20, 40, 0.5);
+            border: 2px solid rgba(0, 255, 170, 0.2);
+            border-radius: 20px;
+            padding: 20px;
+        }
+
+        .uae-map-container.drag-over {
+            border-color: #00ffaa;
+            box-shadow: 0 0 30px rgba(0, 255, 170, 0.3);
+        }
+
+        .uae-map-image {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+            pointer-events: none;
+        }
+
+        .emirate-placeholder {
+            position: absolute;
+            width: 38px;
+            height: 38px;
+            border: 3px dashed rgba(0, 255, 170, 0.5);
+            border-radius: 999px;
+            background: rgba(0, 255, 170, 0.1);
+            transform: translate(-50%, -50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .emirate-placeholder:hover {
+            border-color: rgba(0, 255, 170, 0.8);
+            background: rgba(0, 255, 170, 0.2);
+            transform: translate(-50%, -50%) scale(1.05);
+        }
+
+        .emirate-placeholder.drag-over {
+            border-color: #00ffaa;
+            background: rgba(0, 255, 170, 0.3);
+            box-shadow: 0 0 20px rgba(0, 255, 170, 0.5);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        .emirate-placeholder.wrong {
+            border-color: rgba(255, 80, 80, 0.9);
+            background: rgba(255, 80, 80, 0.18);
+            box-shadow: 0 0 18px rgba(255, 80, 80, 0.45);
+        }
+
+        .emirate-placeholder.filled {
+            border-style: solid;
+            border-color: #00ffaa;
+            background: rgba(0, 255, 170, 0.4);
+        }
+
+        .placeholder-label {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            color: rgba(0, 255, 170, 0.6);
+        }
+
+        .emirate-placeholder.filled .placeholder-label {
+            display: none;
+        }
+
+        .placed-emirate-label {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            background: rgba(0, 255, 170, 0.9);
+            color: #001a0e;
+            padding: 4px 7px;
+            border-radius: 8px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+            transform: translate(-50%, -100%);
+            white-space: nowrap;
+            animation: popIn 0.3s ease;
+            pointer-events: none;
+        }
+
+        @keyframes popIn {
+            0% { transform: translate(-50%, -100%) scale(0); }
+            70% { transform: translate(-50%, -100%) scale(1.12); }
+            100% { transform: translate(-50%, -100%) scale(1); }
+        }
+
+        .emirate-tokens {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            max-width: 700px;
+        }
+
+        .emirate-token {
+            background: linear-gradient(135deg, rgba(0, 255, 170, 0.15), rgba(0, 221, 255, 0.15));
+            border: 1px solid rgba(0, 255, 170, 0.3);
+            border-radius: 12px;
+            padding: 14px 20px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            color: white;
+            cursor: grab;
+            transition: all 0.3s ease;
+            user-select: none;
+            -webkit-user-drag: element;
+        }
+
+        .emirate-token:hover {
+            background: linear-gradient(135deg, rgba(0, 255, 170, 0.25), rgba(0, 221, 255, 0.25));
+            border-color: rgba(0, 255, 170, 0.6);
+            transform: translateX(4px);
+            box-shadow: 0 4px 15px rgba(0, 255, 170, 0.2);
+        }
+
+        .emirate-token:active {
+            cursor: grabbing;
+        }
+
+        .emirate-token.dragging {
+            opacity: 0.5;
+            transform: scale(0.95);
+        }
+
+        .emirate-token.placed {
+            opacity: 0.3;
+            pointer-events: none;
+            text-decoration: line-through;
+        }
+
+        .bonus-progress {
+            text-align: center;
+            margin-top: 24px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .bonus-progress span {
+            color: #00ffaa;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .bonus-reward {
+            text-align: center;
+            margin-top: 32px;
+            padding: 32px;
+            background: rgba(0, 255, 170, 0.1);
+            border: 2px solid rgba(0, 255, 170, 0.4);
+            border-radius: 20px;
+            animation: fadeUp 0.6s ease;
+        }
+
+        .bonus-success-animation {
+            font-size: 48px;
+            margin-bottom: 16px;
+            animation: bounce 1s ease infinite;
+        }
+
+        .bonus-reward h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 22px;
+            color: #00ffaa;
+            margin-bottom: 8px;
+        }
+
+        .bonus-reward p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 16px;
+        }
+
+        .bonus-xp {
+            display: inline-block;
+            background: linear-gradient(135deg, #00ffaa, #00ddff);
+            color: #001a0e;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 10px 24px;
+            border-radius: 30px;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
         }
 
         .challenge-title {
@@ -1951,22 +2905,8 @@
                         </div>
                         <span class="error-message"></span>
                     </div>
-                    <div class="form-group">
-                        <label>Grade</label>
-                        <select id="grade" name="grade" required>
-                            <option value="">Select your grade</option>
-                            <option value="4">Grade 4</option>
-                            <option value="8">Grade 8</option>
-                        </select>
-                        <span class="error-message"></span>
-                    </div>
-                    <div class="form-group">
-                        <label>Subject</label>
-                        <select id="subject" name="subject" required>
-                            <option value="science">Science</option>
-                        </select>
-                        <span class="error-message"></span>
-                    </div>
+                    <input type="hidden" id="grade" name="grade" value="4">
+                    <input type="hidden" id="subject" name="subject" value="science">
                 </div>
 
                 <!-- SIGN IN FORM FIELDS (hidden by default) -->
@@ -2035,7 +2975,7 @@
         <div class="dashboard-container">
             <div class="dashboard-header">
                 <h1>Your Learning Journey</h1>
-                <p>Complete missions, earn XP, and become a sustainability leader</p>
+                <p>Pick a mission, learn new ideas, and earn stars!</p>
                 <div class="guide-welcome" id="guide-welcome-msg">Let's go, Explorer!</div>
             </div>
 
@@ -2044,7 +2984,7 @@
             </div>
 
             <div class="dashboard-footer">
-                Complete all missions to unlock the ultimate challenge! 🚀
+                Finish these 3 missions first, then more missions will unlock! ⭐
             </div>
         </div>
     </div>
@@ -2055,7 +2995,7 @@
             <div class="mission-back-btn" onclick="backToDashboard()">
                 ← <span>Dashboard</span>
             </div>
-            <h2 id="mission-title" class="mission-top-title">Mission Title</h2>
+            <h2 id="mission-screen-title" class="mission-top-title">Mission Title</h2>
             <div class="mission-xp-counter">
                 ⭐ <span id="current-xp">0</span> / <span id="total-xp">45</span> XP
             </div>
@@ -2063,21 +3003,29 @@
         <div class="mission-progress-bar" id="mission-progress-bar"></div>
 
         <div class="mission-tabs">
-            <button class="mission-tab active" data-tab="learn" onclick="switchTab('learn')">📖 Learn</button>
-            <button class="mission-tab" data-tab="quiz" onclick="switchTab('quiz')">❓ Quiz</button>
-            <button class="mission-tab" data-tab="challenge" onclick="switchTab('challenge')">🏆 Challenge</button>
+            <button class="mission-tab active" data-tab="learn" onclick="switchTab('learn')">Learn</button>
+            <button class="mission-tab" data-tab="quiz" onclick="switchTab('quiz')">Quiz</button>
+            <button class="mission-tab" data-tab="challenge" onclick="switchTab('challenge')">Challenge</button>
+            <button class="mission-tab" data-tab="bonus" onclick="switchTab('bonus')">Bonus</button>
         </div>
 
         <div class="mission-content">
             <!-- LEARN TAB -->
             <div class="mission-tab-content active" id="learn-tab">
-                <div class="learn-carousel">
-                    <button class="learn-carousel-button" id="learn-prev" onclick="prevLearnCard()">←</button>
+                <div class="learn-container">
+                    <div class="learn-header">📖 Read all 3 facts to unlock the Quiz</div>
                     <div class="learn-cards" id="learn-cards"></div>
-                    <button class="learn-carousel-button" id="learn-next" onclick="nextLearnCard()">→</button>
+                    <div class="learn-progress-dots" id="learn-progress-dots">
+                        <div class="progress-dot active" data-card="0"></div>
+                        <div class="progress-dot" data-card="1"></div>
+                        <div class="progress-dot" data-card="2"></div>
+                    </div>
+                    <button class="learn-cta-button" id="learn-cta" onclick="switchTab('quiz')">
+                        <div class="learn-cta-button-content">
+                            Ready for the Quiz? <span class="learn-cta-arrow">→</span>
+                        </div>
+                    </button>
                 </div>
-                <div class="learn-carousel-counter"><span id="learn-counter">1 / 3</span></div>
-                <button class="mission-next-btn" onclick="switchTab('quiz')">Next: Take the Quiz →</button>
             </div>
 
             <!-- QUIZ TAB -->
@@ -2088,6 +3036,67 @@
             <!-- CHALLENGE TAB -->
             <div class="mission-tab-content" id="challenge-tab">
                 <div class="challenge-container" id="challenge-container"></div>
+            </div>
+
+            <!-- BONUS TAB - UAE Emirates Drag & Drop -->
+            <div class="mission-tab-content" id="bonus-tab">
+                <div class="bonus-container">
+                    <div class="bonus-header">
+                        <h2>🗺️ Bonus: UAE Map Game!</h2>
+                        <p>Drag each emirate name to the right place on the UAE map.</p>
+                    </div>
+                    
+                    <div class="bonus-game-area">
+                        <!-- UAE Map with placeholder boxes -->
+                        <div class="uae-map-container" id="uae-map-container">
+                            <img src="/uae-map.png" alt="UAE Map" class="uae-map-image" id="uae-map-image">
+                            <!-- Placeholder boxes at emirate locations -->
+                            <div class="emirate-placeholder" data-emirate="abu-dhabi" style="left: 39%; top: 63%;">
+                                <span class="placeholder-label">?</span>
+                            </div>
+                            <div class="emirate-placeholder" data-emirate="dubai" style="left: 52%; top: 54%;">
+                                <span class="placeholder-label">?</span>
+                            </div>
+                            <div class="emirate-placeholder" data-emirate="sharjah" style="left: 58%; top: 49%;">
+                                <span class="placeholder-label">?</span>
+                            </div>
+                            <div class="emirate-placeholder" data-emirate="ajman" style="left: 54%; top: 43%;">
+                                <span class="placeholder-label">?</span>
+                            </div>
+                            <div class="emirate-placeholder" data-emirate="umm-al-quwain" style="left: 56%; top: 35%;">
+                                <span class="placeholder-label">?</span>
+                            </div>
+                            <div class="emirate-placeholder" data-emirate="ras-al-khaimah" style="left: 64%; top: 27%;">
+                                <span class="placeholder-label">?</span>
+                            </div>
+                            <div class="emirate-placeholder" data-emirate="fujairah" style="left: 69%; top: 44%;">
+                                <span class="placeholder-label">?</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Draggable Emirate Tokens -->
+                        <div class="emirate-tokens" id="emirate-tokens">
+                            <div class="emirate-token" draggable="true" data-emirate="abu-dhabi">Abu Dhabi</div>
+                            <div class="emirate-token" draggable="true" data-emirate="dubai">Dubai</div>
+                            <div class="emirate-token" draggable="true" data-emirate="sharjah">Sharjah</div>
+                            <div class="emirate-token" draggable="true" data-emirate="ajman">Ajman</div>
+                            <div class="emirate-token" draggable="true" data-emirate="umm-al-quwain">Umm Al Quwain</div>
+                            <div class="emirate-token" draggable="true" data-emirate="ras-al-khaimah">Ras Al Khaimah</div>
+                            <div class="emirate-token" draggable="true" data-emirate="fujairah">Fujairah</div>
+                        </div>
+                    </div>
+                    
+                    <div class="bonus-progress">
+                        <span id="bonus-score">0</span> / 7 emirates correct
+                    </div>
+                    
+                    <div class="bonus-reward" id="bonus-reward" style="display: none;">
+                        <div class="bonus-success-animation">🎉</div>
+                        <h3>Amazing Job!</h3>
+                        <p>You placed all 7 emirates in the right place!</p>
+                        <div class="bonus-xp">+20 Bonus XP</div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -2343,7 +3352,6 @@
 
         function chooseGuide(guide) {
             chosenGuide = guide;
-            console.log(`Selected: ${guide}`);
             const color = guide === 'sheika' ? 'rgba(0, 255, 170, 0.15)' : 'rgba(0, 150, 255, 0.15)';
             triggerFlash(color);
             
@@ -2509,12 +3517,10 @@
                 isValid = validateField('signin-email', 'Email') && isValid;
                 isValid = validateField('signin-password', 'Password') && isValid;
             } else {
-                // Validate Sign Up form
+                // Validate Sign Up form (grade and subject are hidden, fixed values)
                 isValid = validateField('fullname', 'Full Name') && isValid;
                 isValid = validateField('email', 'Email') && isValid;
                 isValid = validateField('password', 'Password') && isValid;
-                isValid = validateField('grade', 'Grade') && isValid;
-                isValid = validateField('subject', 'Subject') && isValid;
             }
 
             if (isValid) {
@@ -2595,8 +3601,9 @@
             missionsGrid.innerHTML = '';
 
             missionsData.forEach((mission, idx) => {
+                const locked = idx >= 3;
                 const missionCard = document.createElement('div');
-                missionCard.className = `mission-card ${idx === 0 ? 'start-here' : ''}`;
+                missionCard.className = `mission-card ${idx === 0 ? 'start-here' : ''} ${locked ? 'locked' : ''}`;
                 
                 const imagePath = `/mission-${mission.id}.png`;
                 
@@ -2606,21 +3613,23 @@
                         <div style="display: flex; position: absolute; width: 100%; height: 100%; align-items: center; justify-content: center; font-size: 50px; z-index: 5;">${mission.badge.icon}</div>
                     </div>
                     ${idx === 0 ? '<div class="mission-badge start">START HERE!</div>' : ''}
+                    ${locked ? '<div class="mission-badge locked">LOCKED</div>' : ''}
                     <div class="mission-content">
                         <h3 class="mission-title">${mission.title}</h3>
-                        <p class="mission-topic" style="font-size: 12px; color: rgba(255,255,255,0.5); margin-bottom: 12px;">${mission.badge.name}</p>
+                        <p class="mission-topic">${mission.badge.name}</p>
+                        <p class="mission-duration">⏱️ About 10 minutes</p>
                         <div class="mission-stats">
                             <div class="mission-xp">⭐ ${mission.xpTotal} XP</div>
                             <div class="mission-difficulty">⭐⭐⭐</div>
                         </div>
-                        <button class="mission-button" type="button">
-                            START MISSION
+                        <button class="mission-button ${locked ? 'locked' : ''}" type="button" ${locked ? 'disabled' : ''}>
+                            ${locked ? 'Locked' : 'Start Mission'}
                         </button>
                     </div>
                 `;
 
                 const button = missionCard.querySelector('.mission-button');
-                if (button) {
+                if (button && !locked) {
                     button.addEventListener('click', (e) => {
                         e.preventDefault();
                         e.stopPropagation();
@@ -2635,10 +3644,10 @@
         function updateGuideWelcome() {
             const guideMsgEl = document.getElementById('guide-welcome-msg');
             if (chosenGuide === 'sheika') {
-                guideMsgEl.textContent = "Ready to save the planet, Explorer?";
+                guideMsgEl.textContent = "Let’s help our planet together!";
                 guideMsgEl.classList.remove('zayed');
             } else {
-                guideMsgEl.textContent = "Time to innovate and discover, Expert!";
+                guideMsgEl.textContent = "Let’s build cool ideas together!";
                 guideMsgEl.classList.add('zayed');
             }
         }
@@ -2666,7 +3675,11 @@
                         fact: "🌍 Did you know? Masdar City is a super eco-friendly city that saves 40,000 tonnes of pollution every year!",
                         image: "/card-1.png",
                         statValue: 31,
-                        statLabel: "% Less Pollution by 2030"
+                        statLabel: "% Less Pollution by 2030",
+                        hotspots: [
+                            { left: 25, top: 60, text: "Solar panels power 500 homes" },
+                            { left: 70, top: 45, text: "Wind turbines = zero pollution" }
+                        ]
                     },
                     {
                         number: "02",
@@ -2675,7 +3688,11 @@
                         fact: "🌡️ Did you know? It gets so hot in summer that your hand could get burned by touching the ground!",
                         image: "/card-2.png",
                         statValue: 50,
-                        statLabel: "°C Summer Heat"
+                        statLabel: "°C Summer Heat",
+                        hotspots: [
+                            { left: 40, top: 50, text: "Masdar City, Abu Dhabi" },
+                            { left: 75, top: 35, text: "100% renewable energy used here" }
+                        ]
                     },
                     {
                         number: "03",
@@ -2684,7 +3701,11 @@
                         fact: "🌱 Did you know? Planting one tree helps clean the air for 50 years!",
                         image: "/card-3.png",
                         statValue: 1000000,
-                        statLabel: " Youth Green Leaders"
+                        statLabel: " Youth Green Leaders",
+                        hotspots: [
+                            { left: 30, top: 55, text: "Recycling saves 2.5kg CO₂ per bag" },
+                            { left: 65, top: 40, text: "LED bulbs use 75% less energy" }
+                        ]
                     }
                 ],
                 quiz: [
@@ -2734,19 +3755,31 @@
                         number: "01",
                         title: "Mohammed bin Rashid Solar Park",
                         body: "Dubai is home to the world's largest single-site solar park. The Mohammed bin Rashid Al Maktoum Solar Park will generate 5,000 MW of clean energy by 2030, powering hundreds of thousands of homes.",
-                        stat: "☀️ Will power 1.3 million homes by 2030"
+                        stat: "☀️ Will power 1.3 million homes by 2030",
+                        hotspots: [
+                            { left: 30, top: 50, text: "Each panel generates 400 watts" },
+                            { left: 68, top: 42, text: "Dubai Solar Park covers 214 km²" }
+                        ]
                     },
                     {
                         number: "02",
                         title: "Nuclear Clean Energy",
                         body: "The UAE became the first Arab country to operate a nuclear power plant. The Barakah Nuclear Power Plant in Abu Dhabi provides 25% of the UAE's electricity with zero carbon emissions.",
-                        stat: "⚡ Barakah offsets 21 million tonnes of CO₂ annually"
+                        stat: "⚡ Barakah offsets 21 million tonnes of CO₂ annually",
+                        hotspots: [
+                            { left: 35, top: 48, text: "Barakah has 4 reactor units" },
+                            { left: 72, top: 38, text: "Powers 25% of all UAE homes" }
+                        ]
                     },
                     {
                         number: "03",
                         title: "Wind and Hydrogen Future",
                         body: "The UAE is investing in offshore wind farms and green hydrogen production. Green hydrogen, made using solar power, could become one of the UAE's most important exports by 2050.",
-                        stat: "🌬️ UAE aims to produce 1.4 million tonnes of hydrogen by 2031"
+                        stat: "🌬️ UAE aims to produce 1.4 million tonnes of hydrogen by 2031",
+                        hotspots: [
+                            { left: 28, top: 52, text: "Turbine spins at 20 RPM" },
+                            { left: 65, top: 35, text: "Blades stretch 80 meters long" }
+                        ]
                     }
                 ],
                 quiz: [
@@ -2796,19 +3829,31 @@
                         number: "01",
                         title: "Water Scarcity in the UAE",
                         body: "The UAE is one of the most water-scarce countries in the world. With almost no natural rivers or lakes, 99% of drinking water comes from energy-intensive desalination plants along the coast.",
-                        stat: "💧 UAE has only 33mm of rainfall per year on average"
+                        stat: "💧 UAE has only 33mm of rainfall per year on average",
+                        hotspots: [
+                            { left: 32, top: 55, text: "Gulf water desalinated daily" },
+                            { left: 70, top: 40, text: "UAE has 70+ desalination plants" }
+                        ]
                     },
                     {
                         number: "02",
                         title: "Smart Irrigation Technology",
                         body: "UAE farms use AI-powered drip irrigation systems that deliver water directly to plant roots, reducing water waste by up to 70%. This technology is being exported to other water-scarce nations.",
-                        stat: "🌾 Smart irrigation saves 70% more water than traditional methods"
+                        stat: "🌾 Smart irrigation saves 70% more water than traditional methods",
+                        hotspots: [
+                            { left: 38, top: 50, text: "Sensors check soil moisture" },
+                            { left: 72, top: 42, text: "Drip saves 70% more water" }
+                        ]
                     },
                     {
                         number: "03",
                         title: "Cloud Seeding Operations",
                         body: "The UAE is a world leader in cloud seeding — a technology that stimulates rainfall artificially. The National Centre of Meteorology conducts over 300 cloud seeding missions per year.",
-                        stat: "🌧️ Cloud seeding increases UAE rainfall by up to 30%"
+                        stat: "🌧️ Cloud seeding increases UAE rainfall by up to 30%",
+                        hotspots: [
+                            { left: 45, top: 35, text: "Cloud seeding plane altitude: 3km" },
+                            { left: 75, top: 55, text: "Special salt crystals seed clouds" }
+                        ]
                     }
                 ],
                 quiz: [
@@ -2850,7 +3895,7 @@
             },
             {
                 id: 4,
-                title: "AI & Ethics",
+                title: "Using AI the Right Way",
                 color: "#aa66ff",
                 xpTotal: 45,
                 learn: [
@@ -2858,19 +3903,31 @@
                         number: "01",
                         title: "UAE's National AI Strategy",
                         body: "The UAE was the first country in the world to appoint a Minister of Artificial Intelligence. The UAE National AI Strategy 2031 aims to make the UAE a global leader in AI across all sectors.",
-                        stat: "🤖 AI could add $96 billion to UAE economy by 2030"
+                        stat: "🤖 AI could add $96 billion to UAE economy by 2030",
+                        hotspots: [
+                            { left: 30, top: 50, text: "UAE AI Minister: Omar Al Olama" },
+                            { left: 68, top: 38, text: "AI used in 50+ UAE government services" }
+                        ]
                     },
                     {
                         number: "02",
                         title: "AI in UAE Schools",
                         body: "AI is already being used in UAE classrooms to personalise learning for each student, detect when students struggle, and recommend content at the right difficulty level automatically.",
-                        stat: "📚 UAE introduced AI as a school subject in 2019"
+                        stat: "📚 UAE introduced AI as a school subject in 2019",
+                        hotspots: [
+                            { left: 35, top: 52, text: "AI adapts to each student's level" },
+                            { left: 72, top: 40, text: "Introduced in UAE schools: 2019" }
+                        ]
                     },
                     {
                         number: "03",
                         title: "Ethics of AI",
                         body: "As AI grows more powerful, ensuring it is fair, transparent and safe becomes critical. The UAE has developed an AI Ethics Guidelines framework to make sure AI systems respect human rights and cultural values.",
-                        stat: "⚖️ UAE AI ethics covers fairness, privacy and accountability"
+                        stat: "⚖️ UAE AI ethics covers fairness, privacy and accountability",
+                        hotspots: [
+                            { left: 40, top: 48, text: "Fairness is the #1 AI rule" },
+                            { left: 70, top: 55, text: "UAE AI Ethics covers 6 core values" }
+                        ]
                     }
                 ],
                 quiz: [
@@ -2917,7 +3974,7 @@
             },
             {
                 id: 5,
-                title: "Carbon Footprint",
+                title: "My Earth Impact",
                 color: "#ff6644",
                 xpTotal: 45,
                 learn: [
@@ -2925,19 +3982,31 @@
                         number: "01",
                         title: "What Is a Carbon Footprint?",
                         body: "A carbon footprint measures the total greenhouse gases produced by human activities. In the UAE, the average person produces around 20 tonnes of CO₂ per year — one of the highest rates in the world due to energy and cooling needs.",
-                        stat: "🌍 Global average is 4 tonnes per person per year"
+                        stat: "🌍 Global average is 4 tonnes per person per year",
+                        hotspots: [
+                            { left: 33, top: 52, text: "Transport = 24% of UAE emissions" },
+                            { left: 68, top: 40, text: "UAE average: 20 tonnes CO₂/year" }
+                        ]
                     },
                     {
                         number: "02",
                         title: "UAE Net Zero 2050",
                         body: "The UAE was the first Middle Eastern country to commit to Net Zero emissions by 2050. This means balancing the amount of carbon produced with the amount removed — a massive national transformation.",
-                        stat: "🎯 UAE Net Zero target set at COP26 in 2021"
+                        stat: "🎯 UAE Net Zero target set at COP26 in 2021",
+                        hotspots: [
+                            { left: 38, top: 48, text: "Net Zero set at COP26, Glasgow 2021" },
+                            { left: 74, top: 38, text: "UAE invested $163B in clean energy" }
+                        ]
                     },
                     {
                         number: "03",
                         title: "What You Can Do",
                         body: "Small daily actions add up. Taking public transport, eating less meat, reducing screen time on high-energy devices, and buying local products all reduce your personal carbon footprint significantly.",
-                        stat: "🚌 Public transport cuts your carbon footprint by 45%"
+                        stat: "🚌 Public transport cuts your carbon footprint by 45%",
+                        hotspots: [
+                            { left: 30, top: 55, text: "Metro reduces 200,000 car trips daily" },
+                            { left: 65, top: 42, text: "1 tree absorbs 22kg CO₂ per year" }
+                        ]
                     }
                 ],
                 quiz: [
@@ -2991,6 +4060,8 @@
                 missionXP = 0;
                 quizXP = 0;
                 challengeXP = 0;
+                bonusScore = 0;
+                bonusInitialized = false;
                 currentQuestionIndex = 0;
                 challengeItemsPlaced = 0;
                 
@@ -3003,35 +4074,106 @@
                 
                 // Switch to Learn tab
                 switchTab('learn');
+                
+                // Lock quiz and challenge tabs initially
+                document.querySelector('.mission-tab[data-tab="quiz"]').classList.remove('unlocked');
+                document.querySelector('.mission-tab[data-tab="challenge"]').classList.remove('unlocked');
+                document.querySelector('.mission-tab[data-tab="bonus"]').classList.remove('unlocked');
+
+                // Reset bonus map state for each mission run
+                resetBonusGameState();
             }
         }
 
         function loadMissionContent(mission) {
             // Update top bar
-            document.getElementById('mission-title').textContent = mission.title;
+            document.getElementById('mission-screen-title').textContent = mission.title;
             document.getElementById('total-xp').textContent = mission.xpTotal;
             
-            // Load Learn cards as carousel
+            // Load Learn cards as vertical stack with premium effects
             const learnCardsContainer = document.getElementById('learn-cards');
             learnCardsContainer.innerHTML = '';
-            currentLearnCardIndex = 0;
             mission.learn.forEach((card, idx) => {
                 const cardEl = document.createElement('div');
-                cardEl.className = `learn-card ${idx === 0 ? 'active' : 'hidden'}`;
-                const factId = `fact-${card.number}`;
+                cardEl.className = 'learn-card entering';
+                cardEl.setAttribute('data-card-index', idx);
+                cardEl.setAttribute('data-fact-revealed', 'false');
+                const factId = `fact-${mission.id}-${idx}`;
+                // Extract emoji and fact text - format: "🌍 Did you know? Fact text here"
+                let factShort = 'Did you know?';
+                let factDetail = card.fact || 'No fact available';
+                if (card.fact) {
+                    const match = card.fact.match(/^([^?]+)\?\s*(.+)$/);
+                    if (match) {
+                        factShort = match[1] + '?';
+                        factDetail = match[2];
+                    }
+                }
+                
+                // Generate hotspot HTML
+                let hotspotsHtml = '';
+                if (card.hotspots && card.hotspots.length > 0) {
+                    hotspotsHtml = card.hotspots.map((hotspot, hIdx) => `
+                        <div class="image-hotspot" style="left: ${hotspot.left}%; top: ${hotspot.top}%;" data-hotspot="${hIdx}">
+                            <div class="hotspot-tooltip">${hotspot.text}</div>
+                        </div>
+                    `).join('');
+                }
+                
+                // Handle stat display (some cards use 'stat', others use 'statValue' + 'statLabel')
+                let statHtml = '';
+                if (card.statValue !== undefined && card.statLabel) {
+                    statHtml = `<span class="learn-card-stat"><span class="stat-number" data-target="${card.statValue}">0</span>${card.statLabel}</span>`;
+                } else if (card.stat) {
+                    statHtml = `<span class="learn-card-stat">${card.stat}</span>`;
+                }
+                
                 cardEl.innerHTML = `
-                    ${card.image ? `<img src="${card.image}" alt="${card.title}" class="learn-card-image">` : ''}
-                    <div class="learn-card-number">${card.number}</div>
-                    <h3 class="learn-card-title">${card.title}</h3>
-                    <p class="learn-card-body">${card.body}</p>
-                    <button class="learn-card-reveal" onclick="toggleFact('${factId}')">💡 Fun Fact</button>
-                    <div class="learn-card-fact" id="${factId}">${card.fact}</div>
-                    <span class="learn-card-stat"><span class="stat-number" data-target="${card.statValue || 0}">0</span>${card.statLabel}</span>
+                    <div class="card-glare"></div>
+                    <div class="learn-card-image-wrapper">
+                        ${card.image ? `<img src="${card.image}" alt="${card.title}" class="learn-card-image" data-parallax="true">` : ''}
+                        <div class="learn-card-badge">${card.number}</div>
+                        ${hotspotsHtml}
+                    </div>
+                    <div class="learn-card-content">
+                        <h3 class="learn-card-title">${card.title}</h3>
+                        <p class="learn-card-body">${card.body}</p>
+                        <div class="fun-fact-zone" id="zone-${factId}" data-fact-id="${factId}">
+                            <div class="fun-fact-content">
+                                <div class="fun-fact-icon">💡</div>
+                                <div class="fun-fact-text-block">
+                                    <div class="fun-fact-header">Fun Fact</div>
+                                    <div class="fun-fact-text">${factShort}</div>
+                                </div>
+                                <div class="fun-fact-expanded" id="${factId}">
+                                    <div class="fun-fact-did-you-know">Did you know?</div>
+                                    <div class="fun-fact-detail">${factDetail}</div>
+                                </div>
+                            </div>
+                            <div class="fun-fact-overlay">
+                                <span class="fun-fact-overlay-text">Move your cursor here to reveal</span>
+                                <span class="fun-fact-cursor">↗</span>
+                            </div>
+                        </div>
+                        ${statHtml}
+                    </div>
                 `;
                 learnCardsContainer.appendChild(cardEl);
+                
+                // Remove entering class after animation
+                setTimeout(() => {
+                    cardEl.classList.remove('entering');
+                }, 600 + (idx * 150));
             });
-            updateLearnCarouselUI(mission.learn.length);
-            startLearnStatAnimation();
+            
+            // Setup all interactive effects
+            setTimeout(() => {
+                setupCardTiltEffects();
+                setupImageParallaxEffects();
+                setupMagneticFunFactEffects();
+                setupLearnProgressObserver();
+                setupStatCounterObserver();
+            }, 100);
 
             // Load Quiz
             loadQuiz(mission);
@@ -3040,66 +4182,282 @@
             loadChallenge(mission);
         }
 
-        let currentLearnCardIndex = 0;
-        let currentMissionLearnCards = [];
-
-        function toggleFact(factId) {
-            const factEl = document.getElementById(factId);
-            if (factEl) factEl.classList.toggle('revealed');
+        // Effect 1: 3D Card Tilt with Glare
+        function setupCardTiltEffects() {
+            const cards = document.querySelectorAll('.learn-card');
+            cards.forEach(card => {
+                const glare = card.querySelector('.card-glare');
+                
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left - rect.width / 2;
+                    const y = e.clientY - rect.top - rect.height / 2;
+                    const rotateX = (-y / rect.height) * 12;
+                    const rotateY = (x / rect.width) * 12;
+                    
+                    card.classList.add('tilting');
+                    card.classList.remove('resetting');
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+                    
+                    // Update glare position
+                    if (glare) {
+                        const mouseXPercent = ((e.clientX - rect.left) / rect.width) * 100;
+                        const mouseYPercent = ((e.clientY - rect.top) / rect.height) * 100;
+                        glare.style.background = `radial-gradient(circle at ${mouseXPercent}% ${mouseYPercent}%, rgba(255,255,255,0.08) 0%, transparent 60%)`;
+                    }
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    card.classList.remove('tilting');
+                    card.classList.add('resetting');
+                    card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale(1)';
+                });
+            });
         }
 
-        function updateLearnCarouselUI(totalCards) {
+        // Effect 2: Image Parallax Window
+        function setupImageParallaxEffects() {
             const cards = document.querySelectorAll('.learn-card');
-            cards.forEach((card, idx) => {
-                card.classList.remove('active', 'hidden');
-                if (idx === currentLearnCardIndex) {
-                    card.classList.add('active');
+            cards.forEach(card => {
+                const image = card.querySelector('.learn-card-image[data-parallax="true"]');
+                if (!image) return;
+                
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left - rect.width / 2;
+                    const y = e.clientY - rect.top - rect.height / 2;
+                    const moveX = (x / rect.width) * 20;
+                    const moveY = (y / rect.height) * 20;
+                    
+                    image.classList.add('parallaxing');
+                    image.classList.remove('resetting');
+                    image.style.transform = `scale(1.12) translate(${-moveX}px, ${-moveY}px)`;
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    image.classList.remove('parallaxing');
+                    image.classList.add('resetting');
+                    image.style.transform = 'scale(1.12) translate(0,0)';
+                });
+            });
+        }
+
+        // Effect 4: Magnetic Fun Fact Reveal
+        function setupMagneticFunFactEffects() {
+            const zones = document.querySelectorAll('.fun-fact-zone');
+            zones.forEach(zone => {
+                const overlay = zone.querySelector('.fun-fact-overlay');
+                const factId = zone.getAttribute('data-fact-id');
+                
+                zone.addEventListener('mousemove', (e) => {
+                    const rect = zone.getBoundingClientRect();
+                    const centerX = rect.left + rect.width / 2;
+                    const centerY = rect.top + rect.height / 2;
+                    const dx = e.clientX - centerX;
+                    const dy = e.clientY - centerY;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+                    const maxDist = 120;
+                    const opacity = Math.min(distance / maxDist, 1);
+                    
+                    overlay.style.opacity = opacity;
+                    overlay.style.backdropFilter = `blur(${opacity * 8}px)`;
+                    
+                    if (opacity < 0.1) {
+                        zone.classList.add('revealed');
+                        const factEl = document.getElementById(factId);
+                        if (factEl) factEl.classList.add('show');
+                        const card = zone.closest('.learn-card');
+                        if (card) card.setAttribute('data-fact-revealed', 'true');
+                    }
+                });
+                
+                zone.addEventListener('mouseleave', () => {
+                    overlay.style.transition = 'opacity 0.8s ease, backdrop-filter 0.8s ease';
+                    overlay.style.opacity = '1';
+                    overlay.style.backdropFilter = 'blur(8px)';
+                    setTimeout(() => {
+                        overlay.style.transition = 'opacity 0.3s ease, backdrop-filter 0.3s ease';
+                    }, 800);
+                });
+                
+                // Touch support - tap to toggle
+                zone.addEventListener('click', () => {
+                    zone.classList.toggle('revealed');
+                    const factEl = document.getElementById(factId);
+                    if (factEl) factEl.classList.toggle('show');
+                    const card = zone.closest('.learn-card');
+                    if (card) {
+                        const isRevealed = zone.classList.contains('revealed');
+                        card.setAttribute('data-fact-revealed', isRevealed ? 'true' : 'false');
+                    }
+                });
+            });
+        }
+
+        // Track which cards have been viewed for completion
+        let viewedCards = new Set();
+        let learnProgressObserver = null;
+
+        function setupLearnProgressObserver() {
+            // Reset viewed cards
+            viewedCards = new Set();
+            updateProgressDots(0);
+            updateLearnTabStatus();
+            
+            // Disconnect previous observer if exists
+            if (learnProgressObserver) {
+                learnProgressObserver.disconnect();
+            }
+            
+            // Create new observer
+            learnProgressObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const cardIndex = parseInt(entry.target.getAttribute('data-card-index'));
+                        viewedCards.add(cardIndex);
+                        updateProgressDots(cardIndex);
+                        updateLearnTabStatus();
+                        
+                        // Check if all cards viewed
+                        if (viewedCards.size === 3) {
+                            unlockQuizTab();
+                        }
+                    }
+                });
+            }, {
+                threshold: 0.5,
+                rootMargin: '-20% 0px -20% 0px'
+            });
+            
+            // Observe all cards
+            document.querySelectorAll('.learn-card').forEach(card => {
+                learnProgressObserver.observe(card);
+            });
+        }
+
+        // Effect 5: Animated Stat Counter
+        function setupStatCounterObserver() {
+            const statObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const statEl = entry.target;
+                        if (statEl.animated) return;
+                        
+                        const target = parseInt(statEl.dataset.target) || 0;
+                        if (target === 0) {
+                            statEl.animated = true;
+                            return;
+                        }
+                        
+                        statEl.classList.add('animating');
+                        const duration = 1500;
+                        const start = performance.now();
+                        
+                        const update = (time) => {
+                            const progress = Math.min((time - start) / duration, 1);
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            const current = Math.round(eased * target);
+                            statEl.textContent = current.toLocaleString();
+                            
+                            if (progress < 1) {
+                                requestAnimationFrame(update);
+                            } else {
+                                statEl.textContent = target.toLocaleString();
+                                statEl.classList.remove('animating');
+                                statEl.animated = true;
+                            }
+                        };
+                        requestAnimationFrame(update);
+                        statObserver.unobserve(statEl);
+                    }
+                });
+            }, { threshold: 0.3 });
+            
+            document.querySelectorAll('.stat-number[data-target]').forEach(statEl => {
+                statObserver.observe(statEl);
+            });
+        }
+
+        function updateProgressDots(activeIndex) {
+            const dots = document.querySelectorAll('.progress-dot');
+            dots.forEach((dot, idx) => {
+                if (idx <= activeIndex) {
+                    dot.classList.add('active');
                 } else {
-                    card.classList.add('hidden');
+                    dot.classList.remove('active');
                 }
             });
-            document.getElementById('learn-counter').textContent = `${currentLearnCardIndex + 1} / ${totalCards}`;
-            document.getElementById('learn-prev').disabled = currentLearnCardIndex === 0;
-            document.getElementById('learn-next').disabled = currentLearnCardIndex === totalCards - 1;
-            startLearnStatAnimation();
         }
 
-        function nextLearnCard() {
-            const totalCards = document.querySelectorAll('.learn-card').length;
-            if (currentLearnCardIndex < totalCards - 1) {
-                currentLearnCardIndex++;
-                updateLearnCarouselUI(totalCards);
+        function updateLearnTabStatus() {
+            const learnTab = document.querySelector('.mission-tab[data-tab="learn"]');
+            if (viewedCards.size === 3) {
+                learnTab.innerHTML = '📖 Learn <span class="tab-check">✓</span>';
+                learnTab.classList.add('completed');
+            } else {
+                learnTab.innerHTML = '📖 Learn';
+                learnTab.classList.remove('completed');
             }
         }
 
-        function prevLearnCard() {
-            if (currentLearnCardIndex > 0) {
-                currentLearnCardIndex--;
-                updateLearnCarouselUI(document.querySelectorAll('.learn-card').length);
-            }
+        function unlockQuizTab() {
+            const quizTab = document.querySelector('.mission-tab[data-tab="quiz"]');
+            if (quizTab.classList.contains('unlocked')) return;
+            quizTab.classList.add('unlocked');
+            // Pulse animation
+            quizTab.style.animation = 'tabGlow 0.6s ease';
+            setTimeout(() => {
+                quizTab.style.animation = '';
+            }, 600);
         }
 
-        function startLearnStatAnimation() {
-            const activeCard = document.querySelectorAll('.learn-card.active')[0];
-            if (!activeCard) return;
-            const statEl = activeCard.querySelector('.stat-number');
-            if (statEl && !statEl.animated) {
-                const target = parseInt(statEl.dataset.target) || 0;
-                let current = 0;
-                const increment = target / 30;
-                statEl.textContent = '0';
-                const timer = setInterval(() => {
-                    current += increment;
-                    if (current >= target) { statEl.textContent = target; clearInterval(timer); statEl.animated = true; }
-                    else { statEl.textContent = Math.floor(current); }
-                }, 50);
+        function unlockChallengeTab() {
+            const challengeTab = document.querySelector('.mission-tab[data-tab="challenge"]');
+            if (challengeTab.classList.contains('unlocked')) return;
+            challengeTab.classList.add('unlocked');
+            challengeTab.style.animation = 'tabGlow 0.6s ease';
+            setTimeout(() => {
+                challengeTab.style.animation = '';
+            }, 600);
+        }
+
+        function unlockBonusTab() {
+            const bonusTab = document.querySelector('.mission-tab[data-tab="bonus"]');
+            if (bonusTab.classList.contains('unlocked')) return;
+            bonusTab.classList.add('unlocked');
+            bonusTab.style.animation = 'tabGlow 0.6s ease';
+            setTimeout(() => {
+                bonusTab.style.animation = '';
+            }, 600);
+        }
+
+        // Legacy function for compatibility
+        function toggleFunFact(factId) {
+            const factEl = document.getElementById(factId);
+            if (factEl) {
+                factEl.classList.toggle('show');
+                const zone = document.querySelector(`[data-fact-id="${factId}"]`);
+                if (zone) {
+                    zone.classList.toggle('revealed');
+                    const card = zone.closest('.learn-card');
+                    if (card) {
+                        const isRevealed = zone.classList.contains('revealed');
+                        card.setAttribute('data-fact-revealed', isRevealed ? 'true' : 'false');
+                    }
+                }
             }
         }
 
         function switchTab(tabName) {
+            const lockedTabs = ['quiz', 'challenge', 'bonus'];
+            const targetTab = document.querySelector(`.mission-tab[data-tab="${tabName}"]`);
+            if (lockedTabs.includes(tabName) && targetTab && !targetTab.classList.contains('unlocked')) {
+                return;
+            }
+
             const tabs = document.querySelectorAll('.mission-tab');
             const contents = document.querySelectorAll('.mission-tab-content');
-            
+
             tabs.forEach(tab => {
                 if (tab.dataset.tab === tabName) {
                     tab.classList.add('active');
@@ -3114,6 +4472,147 @@
 
             document.getElementById(`${tabName}-tab`).classList.add('active');
             updateProgressBar();
+
+            // Initialize bonus game if switching to bonus tab
+            if (tabName === 'bonus') {
+                initBonusGame();
+            }
+        }
+
+        // BONUS GAME - UAE Emirates Drag & Drop
+        let bonusScore = 0;
+        let bonusInitialized = false;
+
+        function initBonusGame() {
+            if (bonusInitialized) return;
+            bonusInitialized = true;
+
+            const tokens = document.querySelectorAll('.emirate-token');
+            const placeholders = document.querySelectorAll('.emirate-placeholder');
+
+            tokens.forEach(token => {
+                token.addEventListener('dragstart', handleDragStart);
+                token.addEventListener('dragend', handleDragEnd);
+            });
+
+            placeholders.forEach(placeholder => {
+                placeholder.addEventListener('dragover', handleDragOver);
+                placeholder.addEventListener('dragleave', handleDragLeave);
+                placeholder.addEventListener('drop', handleDropOnPlaceholder);
+            });
+        }
+
+        function resetBonusGameState() {
+            bonusScore = 0;
+            const bonusScoreEl = document.getElementById('bonus-score');
+            if (bonusScoreEl) bonusScoreEl.textContent = '0';
+
+            const rewardEl = document.getElementById('bonus-reward');
+            if (rewardEl) {
+                rewardEl.style.display = 'none';
+                const continueBtn = document.getElementById('bonus-continue-btn');
+                if (continueBtn) continueBtn.remove();
+            }
+
+            document.querySelectorAll('.emirate-placeholder').forEach(placeholder => {
+                placeholder.classList.remove('filled', 'drag-over', 'wrong');
+                placeholder.querySelectorAll('.placed-emirate-label').forEach(label => label.remove());
+            });
+
+            document.querySelectorAll('.emirate-token').forEach(token => {
+                token.classList.remove('placed', 'dragging');
+            });
+        }
+
+        function handleDragStart(e) {
+            e.dataTransfer.setData('text/plain', e.target.dataset.emirate);
+            e.dataTransfer.effectAllowed = 'move';
+            e.target.classList.add('dragging');
+        }
+
+        function handleDragEnd(e) {
+            e.target.classList.remove('dragging');
+        }
+
+        function handleDragOver(e) {
+            e.preventDefault();
+            e.dataTransfer.dropEffect = 'move';
+            e.currentTarget.classList.add('drag-over');
+        }
+
+        function handleDragLeave(e) {
+            e.currentTarget.classList.remove('drag-over');
+        }
+
+        function handleDropOnPlaceholder(e) {
+            e.preventDefault();
+            const placeholder = e.currentTarget;
+            placeholder.classList.remove('drag-over');
+
+            const emirateId = e.dataTransfer.getData('text/plain');
+            const targetEmirate = placeholder.dataset.emirate;
+            const token = document.querySelector(`.emirate-token[data-emirate="${emirateId}"]`);
+
+            if (!token || placeholder.classList.contains('filled') || token.classList.contains('placed')) {
+                return;
+            }
+
+            if (emirateId === targetEmirate) {
+                // Correct match!
+                placeholder.classList.add('filled');
+                placeholder.classList.remove('wrong');
+                
+                // Add label inside placeholder
+                const emirateShortNames = {
+                    'abu-dhabi': 'AD',
+                    'dubai': 'DXB',
+                    'sharjah': 'SHJ',
+                    'ajman': 'AJM',
+                    'umm-al-quwain': 'UAQ',
+                    'ras-al-khaimah': 'RAK',
+                    'fujairah': 'FUJ'
+                };
+                const label = document.createElement('div');
+                label.className = 'placed-emirate-label';
+                label.textContent = emirateShortNames[emirateId] || token.textContent.trim();
+                placeholder.appendChild(label);
+
+                // Mark token as placed
+                if (token) {
+                    token.classList.add('placed');
+                }
+
+                bonusScore++;
+                document.getElementById('bonus-score').textContent = bonusScore;
+
+                // Check if all emirates are placed
+                if (bonusScore === 7) {
+                    setTimeout(() => {
+                        document.getElementById('bonus-reward').style.display = 'block';
+                        // Add bonus XP
+                        missionXP += 20;
+                        updateProgressBar();
+                        triggerFlash('#00ffaa');
+
+                        const mission = missionsData.find(m => m.id === currentMissionId);
+                        const rewardEl = document.getElementById('bonus-reward');
+                        if (rewardEl && !document.getElementById('bonus-continue-btn')) {
+                            const continueBtn = document.createElement('button');
+                            continueBtn.id = 'bonus-continue-btn';
+                            continueBtn.className = 'mission-next-btn';
+                            continueBtn.style.marginTop = '14px';
+                            continueBtn.textContent = 'Collect Badge →';
+                            continueBtn.onclick = () => showBadgeScreen(mission);
+                            rewardEl.appendChild(continueBtn);
+                        }
+                    }, 500);
+                }
+            } else {
+                placeholder.classList.add('wrong');
+                setTimeout(() => {
+                    placeholder.classList.remove('wrong');
+                }, 450);
+            }
         }
 
         function updateProgressBar() {
@@ -3126,66 +4625,207 @@
             document.getElementById('current-xp').textContent = totalXP;
         }
 
+        // Quiz answer tracking
+        let quizAnswers = [];
+        let quizTimer = null;
+        let quizStartTime = null;
+
         function loadQuiz(mission) {
             currentQuestionIndex = 0;
+            quizAnswers = [];
             renderQuizQuestion(mission);
         }
 
         function renderQuizQuestion(mission) {
             const container = document.getElementById('quiz-container');
             const q = mission.quiz[currentQuestionIndex];
+            quizStartTime = Date.now();
+            
+            // Build score dots
+            let scoreDotsHtml = '';
+            for (let i = 0; i < mission.quiz.length; i++) {
+                if (i < quizAnswers.length) {
+                    const dotClass = quizAnswers[i] ? 'correct' : 'wrong';
+                    scoreDotsHtml += `<div class="quiz-score-dot ${dotClass}"></div>`;
+                } else {
+                    scoreDotsHtml += `<div class="quiz-score-dot"></div>`;
+                }
+            }
+            
+            // Motivational line
+            const motivations = [
+                "First question — you've got this!",
+                "Halfway there, keep going!",
+                "Last one — finish strong!"
+            ];
+            const motivationText = motivations[currentQuestionIndex] || '';
             
             container.innerHTML = `
                 <div class="quiz-question">
-                    <div class="quiz-question-number">Question ${currentQuestionIndex + 1} of ${mission.quiz.length}</div>
-                    <h3 class="quiz-question-text">${q.question}</h3>
-                    <div class="quiz-options" id="quiz-options">
+                    <div class="quiz-header">
+                        <div class="quiz-question-number">Question ${currentQuestionIndex + 1} of ${mission.quiz.length}</div>
+                        <div class="quiz-score-dots">${scoreDotsHtml}</div>
                     </div>
+                    <div class="quiz-question-text-wrapper">
+                        <div class="quiz-question-line"></div>
+                        <h3 class="quiz-question-text">${q.question}</h3>
+                    </div>
+                    <div class="quiz-timer-wrapper">
+                        <div class="quiz-timer-bar">
+                            <div class="quiz-timer-fill" id="quiz-timer-fill"></div>
+                        </div>
+                        <div class="quiz-timer-text" id="quiz-timer-text">0:30</div>
+                        <div class="quiz-xp-pill" id="quiz-xp-pill">
+                            <span>+</span><span>10 XP</span>
+                        </div>
+                    </div>
+                    <div class="quiz-options" id="quiz-options"></div>
+                    <div class="quiz-motivation">${motivationText}</div>
                 </div>
             `;
-
+            
+            // Start timer
+            startQuizTimer(mission, q.correct, q.explanation);
+            
+            // Build options
             const optionsContainer = container.querySelector('#quiz-options');
+            const colors = ['rgba(59,130,246,0.3)', 'rgba(139,92,246,0.3)', 'rgba(249,115,22,0.3)', 'rgba(0,255,170,0.2)'];
+            
             q.options.forEach((opt, idx) => {
                 const optionEl = document.createElement('div');
                 optionEl.className = 'quiz-option';
+                optionEl.setAttribute('data-option', idx);
                 optionEl.innerHTML = `
                     <div class="quiz-option-letter">${String.fromCharCode(65 + idx)}</div>
                     <span class="quiz-option-text">${opt}</span>
                 `;
                 optionEl.addEventListener('click', () => {
-                    handleQuizAnswer(idx, q.correct, q.explanation);
+                    handleQuizAnswer(idx, q.correct, q.explanation, mission);
                 });
                 optionsContainer.appendChild(optionEl);
             });
         }
 
-        function handleQuizAnswer(selectedIdx, correctIdx, explanation) {
-            const mission = missionsData.find(m => m.id === currentMissionId);
-            const options = document.querySelectorAll('.quiz-option');
-            options.forEach(opt => opt.classList.add('disabled'));
+        function startQuizTimer(mission, correctIdx, explanation) {
+            const timerFill = document.getElementById('quiz-timer-fill');
+            const timerText = document.getElementById('quiz-timer-text');
+            const xpPill = document.getElementById('quiz-xp-pill');
+            
+            let timeLeft = 30;
+            let warningShown = false;
+            
+            quizTimer = setInterval(() => {
+                timeLeft--;
+                const seconds = Math.floor(timeLeft);
+                timerText.textContent = `0:${seconds.toString().padStart(2, '0')}`;
+                
+                // Speed bonus check at 20s remaining (answered within 10s)
+                if (timeLeft === 20 && xpPill) {
+                    xpPill.classList.add('bonus');
+                    xpPill.innerHTML = '<span>+</span><span>15 XP</span><span style="font-size:9px;margin-left:4px;">SPEED!</span>';
+                }
+                
+                // Warning at 10s
+                if (timeLeft <= 10 && !warningShown) {
+                    warningShown = true;
+                    if (timerFill) timerFill.classList.add('warning');
+                    if (timerText) timerText.classList.add('warning');
+                }
+                
+                // Time's up
+                if (timeLeft <= 0) {
+                    clearInterval(quizTimer);
+                    handleQuizAnswer(-1, correctIdx, explanation, mission); // Auto-wrong
+                }
+            }, 1000);
+        }
 
-            const isCorrect = selectedIdx === correctIdx;
-            options[selectedIdx].classList.add(isCorrect ? 'correct' : 'wrong');
-            if (!isCorrect) options[correctIdx].classList.add('correct');
-
-            const feedbackEl = document.createElement('div');
-            feedbackEl.className = `quiz-feedback ${isCorrect ? 'correct' : 'wrong'}`;
-            feedbackEl.innerHTML = isCorrect ? `✓ Correct! ${explanation}` : `✗ Not quite. The correct answer was Option ${String.fromCharCode(65 + correctIdx)}.`;
-            document.querySelector('.quiz-question').appendChild(feedbackEl);
-
-            if (isCorrect) {
-                quizXP += 10;
-                const xpEl = document.createElement('div');
-                xpEl.className = 'xp-earned';
-                xpEl.textContent = '+10 XP';
-                xpEl.style.position = 'absolute';
-                xpEl.style.left = options[selectedIdx].offsetLeft + 'px';
-                xpEl.style.top = options[selectedIdx].offsetTop + 'px';
-                options[selectedIdx].parentElement.appendChild(xpEl);
+        function handleQuizAnswer(selectedIdx, correctIdx, explanation, mission) {
+            // Clear timer
+            if (quizTimer) {
+                clearInterval(quizTimer);
+                quizTimer = null;
             }
-
+            
+            const options = document.querySelectorAll('.quiz-option');
+            const isCorrect = selectedIdx === correctIdx;
+            const answeredFast = quizStartTime && (Date.now() - quizStartTime) < 10000;
+            
+            // Track answer
+            quizAnswers.push(isCorrect);
+            
+            // Disable all options
+            options.forEach(opt => opt.classList.add('disabled'));
+            
+            // Handle correct/wrong styling
+            if (isCorrect) {
+                options[selectedIdx].classList.add('correct');
+                
+                // XP calculation
+                const xpEarned = answeredFast ? 15 : 10;
+                quizXP += xpEarned;
+                
+                // XP float animation
+                const xpEl = document.createElement('div');
+                xpEl.className = 'xp-float';
+                xpEl.textContent = `+${xpEarned} XP`;
+                const clickedOption = options[selectedIdx];
+                const rect = clickedOption.getBoundingClientRect();
+                const containerRect = document.querySelector('.quiz-question').getBoundingClientRect();
+                xpEl.style.left = (rect.left - containerRect.left + rect.width / 2 - 30) + 'px';
+                xpEl.style.top = (rect.top - containerRect.top) + 'px';
+                document.querySelector('.quiz-question').appendChild(xpEl);
+                
+                // Add explanation
+                setTimeout(() => {
+                    const explanationEl = document.createElement('div');
+                    explanationEl.className = 'quiz-explanation';
+                    explanationEl.innerHTML = `
+                        <div class="quiz-explanation-label correct">✓ CORRECT</div>
+                        <div class="quiz-explanation-text">${explanation}</div>
+                    `;
+                    document.querySelector('.quiz-question').appendChild(explanationEl);
+                }, 400);
+                
+            } else {
+                // Wrong answer or timeout
+                if (selectedIdx >= 0) {
+                    options[selectedIdx].classList.add('wrong');
+                }
+                
+                // Highlight correct answer
+                options[correctIdx].classList.add('correct');
+                
+                // Fade wrong options
+                options.forEach((opt, idx) => {
+                    if (idx !== correctIdx && idx !== selectedIdx) {
+                        opt.classList.add('faded');
+                    }
+                });
+                
+                // Add explanation
+                setTimeout(() => {
+                    const explanationEl = document.createElement('div');
+                    explanationEl.className = 'quiz-explanation wrong';
+                    const labelText = selectedIdx === -1 ? "⏱ TIME'S UP" : "✗ NOT QUITE";
+                    explanationEl.innerHTML = `
+                        <div class="quiz-explanation-label wrong">${labelText}</div>
+                        <div class="quiz-explanation-text">
+                            ${selectedIdx !== correctIdx ? `<div class="correct-answer-label">Correct answer →</div>` : ''}
+                            ${explanation}
+                        </div>
+                    `;
+                    document.querySelector('.quiz-question').appendChild(explanationEl);
+                }, 400);
+            }
+            
+            // Remove motivation line
+            const motivation = document.querySelector('.quiz-motivation');
+            if (motivation) motivation.remove();
+            
             updateProgressBar();
-
+            
+            // Delay before next question
             setTimeout(() => {
                 currentQuestionIndex++;
                 if (currentQuestionIndex < mission.quiz.length) {
@@ -3193,20 +4833,28 @@
                 } else {
                     showQuizSummary(mission);
                 }
-            }, 1500);
+            }, 2200);
         }
 
         function showQuizSummary(mission) {
-            const stars = quizXP === 30 ? 3 : quizXP === 20 ? 2 : 1;
+            unlockChallengeTab();
+
+            const stars = quizXP === 30 ? 3 : quizXP >= 20 ? 2 : 1;
+            const totalXP = 30;
+            
+            let starsHtml = '';
+            for (let i = 0; i < 3; i++) {
+                starsHtml += `<div class="quiz-star ${i < stars ? '' : 'empty'}"></div>`;
+            }
+            
             document.getElementById('quiz-container').innerHTML = `
-                <div class="quiz-question">
-                    <div class="quiz-question-text" style="text-align: center; margin-bottom: 24px;">
-                        You scored ${quizXP}/30 XP this round
+                <div class="quiz-summary">
+                    <div class="quiz-summary-title">Quiz Complete!</div>
+                    <div class="quiz-stars">${starsHtml}</div>
+                    <div class="quiz-score-text">
+                        <span class="quiz-score-xp">${quizXP}</span> / ${totalXP} XP earned
                     </div>
-                    <div style="text-align: center; font-size: 24px; margin-bottom: 24px;">
-                        ${Array(stars).fill('⭐').join('')}${Array(3 - stars).fill('☆').join('')}
-                    </div>
-                    <button class="mission-next-btn" onclick="switchTab('challenge')" style="width: 100%;">
+                    <button class="mission-next-btn" onclick="switchTab('challenge')">
                         Continue to Challenge →
                     </button>
                 </div>
@@ -3302,16 +4950,13 @@
             const msgEl = document.getElementById('challenge-message');
             if (allCorrect) {
                 challengeXP = 25;
+                unlockBonusTab();
                 msgEl.className = 'challenge-message success';
-                msgEl.innerHTML = `🎉 Mission Complete! +25 XP earned!`;
+                msgEl.innerHTML = `🎉 Great job! +25 XP earned! Bonus unlocked!<br><button class="mission-next-btn" style="margin-top: 10px;" onclick="switchTab('bonus')">Play Bonus Map Game →</button>`;
                 updateProgressBar();
 
                 // Confetti
                 createConfetti();
-
-                setTimeout(() => {
-                    showBadgeScreen(mission);
-                }, 1500);
             } else {
                 msgEl.className = 'challenge-message error';
                 msgEl.textContent = 'Some items need correction. Try again!';
