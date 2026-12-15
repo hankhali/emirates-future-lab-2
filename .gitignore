@@ -21,6 +21,7 @@ pnpm-debug.log*
 
 # Local deploy state
 .vercel/
+.netlify/
 
 # Editor and OS files
 .vscode/*
